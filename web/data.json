@@ -13,10 +13,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 6.24,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1145360/",
@@ -43,7 +43,7 @@
    "horas_completo": 95.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:10+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:27+00:00"
  },
  {
   "id": 2,
@@ -59,10 +59,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/292030/",
@@ -89,7 +89,7 @@
    "horas_completo": 175.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:08+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:25+00:00"
  },
  {
   "id": 3,
@@ -104,10 +104,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 14.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1174180/",
@@ -134,7 +134,7 @@
    "horas_completo": 196.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:07+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:25+00:00"
  },
  {
   "id": 4,
@@ -180,7 +180,7 @@
    "horas_completo": 89.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:07+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:26+00:00"
  },
  {
   "id": 5,
@@ -195,10 +195,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1091500/",
@@ -225,7 +225,7 @@
    "horas_completo": 109.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:10+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:28+00:00"
  },
  {
   "id": 6,
@@ -241,10 +241,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 38.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 35,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1245620/",
@@ -271,7 +271,7 @@
    "horas_completo": 136.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:11+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:29+00:00"
  },
  {
   "id": 7,
@@ -316,7 +316,7 @@
    "horas_completo": 100.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:12+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:30+00:00"
  },
  {
   "id": 8,
@@ -331,10 +331,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/814380/",
@@ -361,7 +361,7 @@
    "horas_completo": 69.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:13+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:31+00:00"
  },
  {
   "id": 9,
@@ -376,10 +376,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1593500/",
@@ -406,7 +406,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:14+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:32+00:00"
  },
  {
   "id": 10,
@@ -422,10 +422,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 35.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2322010/",
@@ -452,7 +452,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:15+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:33+00:00"
  },
  {
   "id": 11,
@@ -467,10 +467,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1817070/",
@@ -497,7 +497,7 @@
    "horas_completo": 44.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:16+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:34+00:00"
  },
  {
   "id": 12,
@@ -513,10 +513,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1817190/",
@@ -543,7 +543,7 @@
    "horas_completo": 18.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:17+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:35+00:00"
  },
  {
   "id": 13,
@@ -558,10 +558,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 40.19,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 33,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2651280/",
@@ -588,7 +588,7 @@
    "horas_completo": 28.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:18+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:36+00:00"
  },
  {
   "id": 14,
@@ -603,10 +603,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 24.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2561580/",
@@ -633,7 +633,7 @@
    "horas_completo": 75.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:19+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:37+00:00"
  },
  {
   "id": 15,
@@ -648,10 +648,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2420110/",
@@ -678,7 +678,7 @@
    "horas_completo": 119.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:20+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:38+00:00"
  },
  {
   "id": 16,
@@ -694,10 +694,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2215430/",
@@ -724,7 +724,7 @@
    "horas_completo": 62.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:21+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:39+00:00"
  },
  {
   "id": 17,
@@ -739,10 +739,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1888930/",
@@ -769,7 +769,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:22+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:40+00:00"
  },
  {
   "id": 18,
@@ -784,10 +784,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 33.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 33,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2531310/",
@@ -814,7 +814,7 @@
    "horas_completo": 45.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:23+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:41+00:00"
  },
  {
   "id": 19,
@@ -829,10 +829,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 16.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1659420/",
@@ -859,7 +859,7 @@
    "horas_completo": 52.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:24+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:42+00:00"
  },
  {
   "id": 20,
@@ -874,10 +874,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 13.19,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1259420/",
@@ -904,7 +904,7 @@
    "horas_completo": 65.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:25+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:43+00:00"
  },
  {
   "id": 21,
@@ -919,10 +919,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1850570/",
@@ -949,7 +949,7 @@
    "horas_completo": 111.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:26+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:44+00:00"
  },
  {
   "id": 22,
@@ -964,10 +964,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 19.79,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1649240/",
@@ -994,7 +994,7 @@
    "horas_completo": 63.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:27+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:45+00:00"
  },
  {
   "id": 23,
@@ -1009,10 +1009,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 19.79,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1895880/",
@@ -1039,7 +1039,7 @@
    "horas_completo": 18.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:28+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:46+00:00"
  },
  {
   "id": 24,
@@ -1055,10 +1055,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 19.79,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1599660/",
@@ -1085,7 +1085,7 @@
    "horas_completo": 34.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:29+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:47+00:00"
  },
  {
   "id": 25,
@@ -1100,10 +1100,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 29.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 25,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/553850/",
@@ -1130,7 +1130,7 @@
    "horas_completo": 88.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:48+00:00"
  },
  {
   "id": 26,
@@ -1145,10 +1145,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 40.19,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 33,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/3489700/",
@@ -1175,7 +1175,7 @@
    "horas_completo": 57.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:49+00:00"
  },
  {
   "id": 27,
@@ -1190,10 +1190,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 24.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1340990/",
@@ -1216,11 +1216,11 @@
    "ok": true
   },
   "hltb": {
-   "horas_main": 25.5,
+   "horas_main": 25.4,
    "horas_completo": 68.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:32+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:50+00:00"
  },
  {
   "id": 28,
@@ -1235,10 +1235,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 38.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 35,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1086940/",
@@ -1265,7 +1265,7 @@
    "horas_completo": 181.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:33+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:51+00:00"
  },
  {
   "id": 29,
@@ -1280,10 +1280,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/489830/",
@@ -1310,7 +1310,7 @@
    "horas_completo": 203.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:34+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:52+00:00"
  },
  {
   "id": 30,
@@ -1326,10 +1326,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/377160/",
@@ -1356,7 +1356,7 @@
    "horas_completo": 160.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:24:35+00:00"
+  "ultima_actualizacion": "2026-12-17T21:47:53+00:00"
  },
  {
   "id": 31,
@@ -1402,7 +1402,7 @@
    "horas_completo": 65.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:13+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:31+00:00"
  },
  {
   "id": 32,
@@ -1448,7 +1448,7 @@
    "horas_completo": 36.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:16+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:34+00:00"
  },
  {
   "id": 33,
@@ -1494,7 +1494,7 @@
    "horas_completo": 20.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:21+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:36+00:00"
  },
  {
   "id": 34,
@@ -1540,7 +1540,7 @@
    "horas_completo": 38.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:22+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:38+00:00"
  },
  {
   "id": 35,
@@ -1586,7 +1586,7 @@
    "horas_completo": 28.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:14+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:33+00:00"
  },
  {
   "id": 36,
@@ -1631,7 +1631,7 @@
    "horas_completo": 429.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:15+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:34+00:00"
  },
  {
   "id": 37,
@@ -1677,7 +1677,7 @@
    "horas_completo": 187.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:17+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:37+00:00"
  },
  {
   "id": 38,
@@ -1722,7 +1722,7 @@
    "horas_completo": 115.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:18+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:37+00:00"
  },
  {
   "id": 39,
@@ -1738,10 +1738,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 7.49,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/601150/",
@@ -1768,7 +1768,7 @@
    "horas_completo": 78.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:22+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:39+00:00"
  },
  {
   "id": 40,
@@ -1814,7 +1814,7 @@
    "horas_completo": 71.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:20+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:41+00:00"
  },
  {
   "id": 41,
@@ -1859,7 +1859,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:23+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:41+00:00"
  },
  {
   "id": 42,
@@ -1875,10 +1875,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1687950/",
@@ -1905,7 +1905,7 @@
    "horas_completo": 140.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:24+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:42+00:00"
  },
  {
   "id": 43,
@@ -1921,10 +1921,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2161700/",
@@ -1951,7 +1951,7 @@
    "horas_completo": 100.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:25+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:43+00:00"
  },
  {
   "id": 44,
@@ -1966,10 +1966,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/524220/",
@@ -1996,7 +1996,7 @@
    "horas_completo": 61.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:26+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:44+00:00"
  },
  {
   "id": 45,
@@ -2011,10 +2011,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.19,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 82,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1462040/",
@@ -2041,7 +2041,7 @@
    "horas_completo": 85.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:27+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:46+00:00"
  },
  {
   "id": 46,
@@ -2056,10 +2056,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2515020/",
@@ -2086,7 +2086,7 @@
    "horas_completo": 82.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:28+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:47+00:00"
  },
  {
   "id": 47,
@@ -2101,10 +2101,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 11.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/359870/",
@@ -2131,7 +2131,7 @@
    "horas_completo": 162.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:29+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:48+00:00"
  },
  {
   "id": 48,
@@ -2146,10 +2146,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 19.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1295510/",
@@ -2176,7 +2176,7 @@
    "horas_completo": 129.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:30+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:49+00:00"
  },
  {
   "id": 49,
@@ -2191,10 +2191,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 7.49,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/367520/",
@@ -2221,7 +2221,7 @@
    "horas_completo": 65.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:49+00:00"
  },
  {
   "id": 50,
@@ -2236,10 +2236,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/504230/",
@@ -2266,7 +2266,7 @@
    "horas_completo": 39.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:32+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:50+00:00"
  },
  {
   "id": 51,
@@ -2311,7 +2311,7 @@
    "horas_completo": 91.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:33+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:51+00:00"
  },
  {
   "id": 52,
@@ -2326,10 +2326,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 8.99,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/413150/",
@@ -2356,7 +2356,7 @@
    "horas_completo": 173.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:34+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:52+00:00"
  },
  {
   "id": 53,
@@ -2371,10 +2371,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 13.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/268910/",
@@ -2401,7 +2401,7 @@
    "horas_completo": 28.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:35+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:53+00:00"
  },
  {
   "id": 54,
@@ -2416,10 +2416,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 2.49,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/304430/",
@@ -2446,7 +2446,7 @@
    "horas_completo": 4.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:55+00:00"
  },
  {
   "id": 55,
@@ -2462,10 +2462,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 12.49,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/753640/",
@@ -2492,7 +2492,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:56+00:00"
  },
  {
   "id": 56,
@@ -2508,10 +2508,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/632470/",
@@ -2538,7 +2538,7 @@
    "horas_completo": 48.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:39+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:57+00:00"
  },
  {
   "id": 57,
@@ -2584,7 +2584,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:42+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:00+00:00"
  },
  {
   "id": 58,
@@ -2600,10 +2600,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 14.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/553420/",
@@ -2630,7 +2630,7 @@
    "horas_completo": 21.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:40+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:59+00:00"
  },
  {
   "id": 59,
@@ -2646,10 +2646,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2138710/",
@@ -2676,7 +2676,7 @@
    "horas_completo": 22.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:25:41+00:00"
+  "ultima_actualizacion": "2026-12-17T21:48:59+00:00"
  },
  {
   "id": 60,
@@ -2692,10 +2692,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1426210/",
@@ -2722,7 +2722,7 @@
    "horas_completo": 16.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:21+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:38+00:00"
  },
  {
   "id": 61,
@@ -2737,10 +2737,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 2.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1222700/",
@@ -2767,7 +2767,7 @@
    "horas_completo": 7.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:23+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:42+00:00"
  },
  {
   "id": 62,
@@ -2782,10 +2782,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 29.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2001120/",
@@ -2812,7 +2812,7 @@
    "horas_completo": 16.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:25+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:44+00:00"
  },
  {
   "id": 63,
@@ -2828,10 +2828,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1627720/",
@@ -2858,7 +2858,7 @@
    "horas_completo": 58.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:27+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:45+00:00"
  },
  {
   "id": 64,
@@ -2874,10 +2874,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/990080/",
@@ -2904,7 +2904,7 @@
    "horas_completo": 72.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:22+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:40+00:00"
  },
  {
   "id": 65,
@@ -2919,10 +2919,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1172380/",
@@ -2949,7 +2949,7 @@
    "horas_completo": 31.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:24+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:41+00:00"
  },
  {
   "id": 66,
@@ -2964,10 +2964,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 10.49,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1774580/",
@@ -2994,7 +2994,7 @@
    "horas_completo": 55.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:26+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:43+00:00"
  },
  {
   "id": 67,
@@ -3009,10 +3009,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1328670/",
@@ -3039,7 +3039,7 @@
    "horas_completo": 138.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:28+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:45+00:00"
  },
  {
   "id": 68,
@@ -3054,10 +3054,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 14.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1845910/",
@@ -3084,7 +3084,7 @@
    "horas_completo": 78.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:29+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:47+00:00"
  },
  {
   "id": 69,
@@ -3130,7 +3130,7 @@
    "horas_completo": 153.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:30+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:48+00:00"
  },
  {
   "id": 70,
@@ -3175,7 +3175,7 @@
    "horas_completo": 145.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:49+00:00"
  },
  {
   "id": 71,
@@ -3221,7 +3221,7 @@
    "horas_completo": 30.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:32+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:50+00:00"
  },
  {
   "id": 72,
@@ -3237,10 +3237,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 14.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2369390/",
@@ -3267,7 +3267,7 @@
    "horas_completo": 65.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:33+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:51+00:00"
  },
  {
   "id": 73,
@@ -3282,10 +3282,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/552520/",
@@ -3308,11 +3308,11 @@
    "ok": true
   },
   "hltb": {
-   "horas_main": 18.5,
+   "horas_main": 18.4,
    "horas_completo": 47.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:34+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:52+00:00"
  },
  {
   "id": 74,
@@ -3327,10 +3327,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 7.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/447040/",
@@ -3357,7 +3357,7 @@
    "horas_completo": 46.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:35+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:53+00:00"
  },
  {
   "id": 75,
@@ -3373,10 +3373,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 2.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1659040/",
@@ -3403,7 +3403,7 @@
    "horas_completo": 260.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:36+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:54+00:00"
  },
  {
   "id": 76,
@@ -3419,10 +3419,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 5.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
     "en_oferta": true,
-    "descuento_pct": 85,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/870780/",
@@ -3449,7 +3449,7 @@
    "horas_completo": 38.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:55+00:00"
  },
  {
   "id": 77,
@@ -3464,10 +3464,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 3.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/208650/",
@@ -3494,7 +3494,7 @@
    "horas_completo": 51.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:38+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:56+00:00"
  },
  {
   "id": 78,
@@ -3509,10 +3509,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/356190/",
@@ -3539,7 +3539,7 @@
    "horas_completo": 57.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:39+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:57+00:00"
  },
  {
   "id": 79,
@@ -3554,10 +3554,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 7.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1971870/",
@@ -3584,7 +3584,7 @@
    "horas_completo": 60.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:40+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:57+00:00"
  },
  {
   "id": 80,
@@ -3599,10 +3599,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/976310/",
@@ -3629,7 +3629,7 @@
    "horas_completo": 61.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:41+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:59+00:00"
  },
  {
   "id": 81,
@@ -3645,10 +3645,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 9.89,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/782330/",
@@ -3675,7 +3675,7 @@
    "horas_completo": 29.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:42+00:00"
+  "ultima_actualizacion": "2026-12-17T21:49:59+00:00"
  },
  {
   "id": 82,
@@ -3690,10 +3690,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 3.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/379720/",
@@ -3720,7 +3720,7 @@
    "horas_completo": 27.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:44+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:02+00:00"
  },
  {
   "id": 83,
@@ -3735,10 +3735,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
-    "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "precio_actual": 4.79,
+    "precio_regular": 59.99,
+    "en_oferta": true,
+    "descuento_pct": 92,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/612880/",
@@ -3765,7 +3765,7 @@
    "horas_completo": 34.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:47+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:04+00:00"
  },
  {
   "id": 84,
@@ -3780,10 +3780,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 5.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/480490/",
@@ -3810,7 +3810,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:45+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:02+00:00"
  },
  {
   "id": 85,
@@ -3825,10 +3825,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 5.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/403640/",
@@ -3855,7 +3855,7 @@
    "horas_completo": 46.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:46+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:04+00:00"
  },
  {
   "id": 86,
@@ -3870,10 +3870,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 11.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1252330/",
@@ -3900,7 +3900,7 @@
    "horas_completo": 36.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:48+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:06+00:00"
  },
  {
   "id": 87,
@@ -3915,10 +3915,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1920490/",
@@ -3945,7 +3945,7 @@
    "horas_completo": 40.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:49+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:07+00:00"
  },
  {
   "id": 88,
@@ -3961,10 +3961,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/397540/",
@@ -3991,7 +3991,7 @@
    "horas_completo": 85.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:26:50+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:07+00:00"
  },
  {
   "id": 89,
@@ -4007,10 +4007,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 5.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1286680/",
@@ -4037,7 +4037,7 @@
    "horas_completo": 52.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:29+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:46+00:00"
  },
  {
   "id": 90,
@@ -4083,7 +4083,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:49+00:00"
  },
  {
   "id": 91,
@@ -4098,10 +4098,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 41.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2358720/",
@@ -4128,7 +4128,7 @@
    "horas_completo": 67.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:34+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:49+00:00"
  },
  {
   "id": 92,
@@ -4144,10 +4144,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1313140/",
@@ -4174,7 +4174,7 @@
    "horas_completo": 30.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:36+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:52+00:00"
  },
  {
   "id": 93,
@@ -4220,7 +4220,7 @@
    "horas_completo": 58.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:30+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:48+00:00"
  },
  {
   "id": 94,
@@ -4235,10 +4235,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 9.99,
+    "precio_actual": 4.99,
     "precio_regular": 9.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/105600/",
@@ -4265,7 +4265,7 @@
    "horas_completo": 206.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:31+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:50+00:00"
  },
  {
   "id": 95,
@@ -4281,10 +4281,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/275850/",
@@ -4311,7 +4311,7 @@
    "horas_completo": 155.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:33+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:51+00:00"
  },
  {
   "id": 96,
@@ -4327,10 +4327,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 7.49,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/264710/",
@@ -4357,7 +4357,7 @@
    "horas_completo": 51.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:35+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:54+00:00"
  },
  {
   "id": 97,
@@ -4372,10 +4372,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 7.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/837470/",
@@ -4402,7 +4402,7 @@
    "horas_completo": 6.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:55+00:00"
  },
  {
   "id": 98,
@@ -4417,10 +4417,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 6.24,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/728880/",
@@ -4447,7 +4447,7 @@
    "horas_completo": 25.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:38+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:56+00:00"
  },
  {
   "id": 99,
@@ -4463,10 +4463,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 11.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1954200/",
@@ -4493,7 +4493,7 @@
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:39+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:56+00:00"
  },
  {
   "id": 100,
@@ -4509,10 +4509,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 14.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1332010/",
@@ -4539,7 +4539,7 @@
    "horas_completo": 10.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:40+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:57+00:00"
  },
  {
   "id": 101,
@@ -4555,10 +4555,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 34.99,
+    "precio_actual": 17.49,
     "precio_regular": 34.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1244090/",
@@ -4585,7 +4585,7 @@
    "horas_completo": 43.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:41+00:00"
+  "ultima_actualizacion": "2026-12-17T21:50:58+00:00"
  },
  {
   "id": 102,
@@ -4601,10 +4601,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1971650/",
@@ -4631,7 +4631,7 @@
    "horas_completo": 94.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:42+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:00+00:00"
  },
  {
   "id": 103,
@@ -4647,10 +4647,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1237320/",
@@ -4677,7 +4677,7 @@
    "horas_completo": 26.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:43+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:00+00:00"
  },
  {
   "id": 104,
@@ -4692,10 +4692,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/584400/",
@@ -4722,7 +4722,7 @@
    "horas_completo": 19.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:43+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:02+00:00"
  },
  {
   "id": 106,
@@ -4738,10 +4738,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 13.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2072450/",
@@ -4768,7 +4768,7 @@
    "horas_completo": 118.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:45+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:03+00:00"
  },
  {
   "id": 107,
@@ -4784,10 +4784,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2058180/",
@@ -4814,7 +4814,7 @@
    "horas_completo": 99.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:46+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:04+00:00"
  },
  {
   "id": 108,
@@ -4829,10 +4829,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 14.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1475810/",
@@ -4859,7 +4859,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:47+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:04+00:00"
  },
  {
   "id": 109,
@@ -4905,7 +4905,7 @@
    "horas_completo": 102.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:48+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:05+00:00"
  },
  {
   "id": 110,
@@ -4920,10 +4920,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1693980/",
@@ -4950,7 +4950,7 @@
    "horas_completo": 30.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:48+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:06+00:00"
  },
  {
   "id": 111,
@@ -4966,10 +4966,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1544020/",
@@ -4996,7 +4996,7 @@
    "horas_completo": 15.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:50+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:08+00:00"
  },
  {
   "id": 112,
@@ -5042,7 +5042,7 @@
    "horas_completo": 91.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:51+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:09+00:00"
  },
  {
   "id": 113,
@@ -5057,10 +5057,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1771300/",
@@ -5087,7 +5087,7 @@
    "horas_completo": 149.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:52+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:09+00:00"
  },
  {
   "id": 114,
@@ -5102,10 +5102,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 47.99,
-    "precio_regular": 59.99,
+    "precio_actual": 34.99,
+    "precio_regular": 49.99,
     "en_oferta": true,
-    "descuento_pct": 20,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1903340/",
@@ -5132,7 +5132,7 @@
    "horas_completo": 68.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:53+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:10+00:00"
  },
  {
   "id": 115,
@@ -5147,10 +5147,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 19.59,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 72,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2124490/",
@@ -5177,7 +5177,7 @@
    "horas_completo": 32.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:54+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:11+00:00"
  },
  {
   "id": 346,
@@ -5222,7 +5222,7 @@
    "horas_completo": 100.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:55+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:13+00:00"
  },
  {
   "id": 347,
@@ -5267,7 +5267,7 @@
    "horas_completo": 86.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:56+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:14+00:00"
  },
  {
   "id": 348,
@@ -5282,10 +5282,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/939960/",
@@ -5312,7 +5312,7 @@
    "horas_completo": 29.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:15+00:00"
  },
  {
   "id": 349,
@@ -5328,10 +5328,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2239550/",
@@ -5358,7 +5358,7 @@
    "horas_completo": 50.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:27:58+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:16+00:00"
  },
  {
   "id": 350,
@@ -5374,10 +5374,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2221920/",
@@ -5404,7 +5404,7 @@
    "horas_completo": 62.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:35+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:55+00:00"
  },
  {
   "id": 351,
@@ -5420,10 +5420,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 11.99,
+    "precio_actual": 5.99,
     "precio_regular": 29.99,
     "en_oferta": true,
-    "descuento_pct": 60,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2751000/",
@@ -5450,7 +5450,7 @@
    "horas_completo": 31.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:39+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:57+00:00"
  },
  {
   "id": 352,
@@ -5465,10 +5465,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 13.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2842040/",
@@ -5495,7 +5495,7 @@
    "horas_completo": 66.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:40+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:58+00:00"
  },
  {
   "id": 353,
@@ -5510,10 +5510,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 14.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2840770/",
@@ -5540,7 +5540,7 @@
    "horas_completo": 86.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:44+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:01+00:00"
  },
  {
   "id": 354,
@@ -5585,7 +5585,7 @@
    "horas_completo": 51.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:56+00:00"
  },
  {
   "id": 355,
@@ -5630,7 +5630,7 @@
    "horas_completo": 35.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:37+00:00"
+  "ultima_actualizacion": "2026-12-17T21:51:59+00:00"
  },
  {
   "id": 356,
@@ -5675,7 +5675,7 @@
    "horas_completo": 36.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:40+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:00+00:00"
  },
  {
   "id": 357,
@@ -5720,7 +5720,7 @@
    "horas_completo": 94.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:41+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:02+00:00"
  },
  {
   "id": 358,
@@ -5765,7 +5765,7 @@
    "horas_completo": 113.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:43+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:03+00:00"
  },
  {
   "id": 359,
@@ -5810,7 +5810,7 @@
    "horas_completo": 18.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:44+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:04+00:00"
  },
  {
   "id": 360,
@@ -5855,7 +5855,7 @@
    "horas_completo": 139.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:46+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:05+00:00"
  },
  {
   "id": 361,
@@ -5900,7 +5900,7 @@
    "horas_completo": 68.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:47+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:07+00:00"
  },
  {
   "id": 362,
@@ -5945,7 +5945,7 @@
    "horas_completo": 102.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:48+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:07+00:00"
  },
  {
   "id": 363,
@@ -5991,7 +5991,7 @@
    "horas_completo": 74.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:49+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:08+00:00"
  },
  {
   "id": 364,
@@ -6036,7 +6036,7 @@
    "horas_completo": 152.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:50+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:09+00:00"
  },
  {
   "id": 365,
@@ -6081,7 +6081,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:51+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:10+00:00"
  },
  {
   "id": 366,
@@ -6127,7 +6127,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:51+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:11+00:00"
  },
  {
   "id": 367,
@@ -6172,7 +6172,7 @@
    "horas_completo": 44.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:53+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:12+00:00"
  },
  {
   "id": 368,
@@ -6187,8 +6187,8 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 7.99,
-    "precio_regular": 79.99,
+    "precio_actual": 5.99,
+    "precio_regular": 59.99,
     "en_oferta": true,
     "descuento_pct": 90,
     "formato": "Digital",
@@ -6217,7 +6217,7 @@
    "horas_completo": 62.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:54+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:13+00:00"
  },
  {
   "id": 369,
@@ -6232,8 +6232,8 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 7.49,
-    "precio_regular": 29.99,
+    "precio_actual": 4.99,
+    "precio_regular": 19.99,
     "en_oferta": true,
     "descuento_pct": 75,
     "formato": "Digital",
@@ -6262,7 +6262,7 @@
    "horas_completo": 9.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:55+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:14+00:00"
  },
  {
   "id": 370,
@@ -6307,7 +6307,7 @@
    "horas_completo": 8.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:55+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:15+00:00"
  },
  {
   "id": 371,
@@ -6353,7 +6353,7 @@
    "horas_completo": 60.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:57+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:16+00:00"
  },
  {
   "id": 372,
@@ -6398,7 +6398,7 @@
    "horas_completo": 19.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:58+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:17+00:00"
  },
  {
   "id": 373,
@@ -6413,10 +6413,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 7.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2909400/",
@@ -6443,7 +6443,7 @@
    "horas_completo": 160.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:28:59+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:18+00:00"
  },
  {
   "id": 374,
@@ -6458,10 +6458,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 14.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/595520/",
@@ -6488,7 +6488,7 @@
    "horas_completo": 105.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:00+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:19+00:00"
  },
  {
   "id": 375,
@@ -6503,10 +6503,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 20.99,
+    "precio_actual": 6.29,
     "precio_regular": 20.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/377840/",
@@ -6530,10 +6530,10 @@
   },
   "hltb": {
    "horas_main": 37.9,
-   "horas_completo": 81.3,
+   "horas_completo": 81.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:01+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:20+00:00"
  },
  {
   "id": 376,
@@ -6549,10 +6549,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 11.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1358700/",
@@ -6579,7 +6579,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:02+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:21+00:00"
  },
  {
   "id": 377,
@@ -6594,10 +6594,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 24.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1072420/",
@@ -6624,7 +6624,7 @@
    "horas_completo": 127.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:22+00:00"
  },
  {
   "id": 378,
@@ -6640,10 +6640,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/936790/",
@@ -6670,7 +6670,7 @@
    "horas_completo": 13.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:04+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:23+00:00"
  },
  {
   "id": 379,
@@ -6686,10 +6686,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1088850/",
@@ -6716,7 +6716,7 @@
    "horas_completo": 26.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:04+00:00"
+  "ultima_actualizacion": "2026-12-17T21:52:28+00:00"
  },
  {
   "id": 380,
@@ -6731,10 +6731,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 20.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1680880/",
@@ -6761,7 +6761,7 @@
    "horas_completo": 57.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:43+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:03+00:00"
  },
  {
   "id": 381,
@@ -6777,10 +6777,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 6.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 65,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1235140/",
@@ -6807,7 +6807,7 @@
    "horas_completo": 103.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:45+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:05+00:00"
  },
  {
   "id": 382,
@@ -6822,10 +6822,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 1.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/3717330/",
@@ -6852,7 +6852,7 @@
    "horas_completo": 84.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:47+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:06+00:00"
  },
  {
   "id": 383,
@@ -6867,10 +6867,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 1.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/3717340/",
@@ -6897,7 +6897,7 @@
    "horas_completo": 80.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:49+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:10+00:00"
  },
  {
   "id": 384,
@@ -6913,10 +6913,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 9.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2375550/",
@@ -6943,7 +6943,7 @@
    "horas_completo": 33.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:44+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:05+00:00"
  },
  {
   "id": 385,
@@ -6959,10 +6959,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2058190/",
@@ -6989,7 +6989,7 @@
    "horas_completo": 108.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:46+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:08+00:00"
  },
  {
   "id": 386,
@@ -7004,10 +7004,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 11.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2055290/",
@@ -7034,7 +7034,7 @@
    "horas_completo": 20.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:48+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:09+00:00"
  },
  {
   "id": 387,
@@ -7050,10 +7050,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 12.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2513280/",
@@ -7080,7 +7080,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:50+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:11+00:00"
  },
  {
   "id": 388,
@@ -7095,10 +7095,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1382330/",
@@ -7125,7 +7125,7 @@
    "horas_completo": 70.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:51+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:12+00:00"
  },
  {
   "id": 389,
@@ -7140,10 +7140,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1113000/",
@@ -7170,7 +7170,7 @@
    "horas_completo": 132.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:52+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:13+00:00"
  },
  {
   "id": 390,
@@ -7186,10 +7186,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 31.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 20,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2679460/",
@@ -7216,7 +7216,7 @@
    "horas_completo": 109.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:53+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:14+00:00"
  },
  {
   "id": 391,
@@ -7232,10 +7232,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1875830/",
@@ -7260,10 +7260,10 @@
   },
   "hltb": {
    "horas_main": 45.4,
-   "horas_completo": 115.7,
+   "horas_completo": 116.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:54+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:15+00:00"
  },
  {
   "id": 392,
@@ -7278,10 +7278,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 2.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/535930/",
@@ -7308,7 +7308,7 @@
    "horas_completo": 127.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:55+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:16+00:00"
  },
  {
   "id": 393,
@@ -7324,10 +7324,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 4.49,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1649080/",
@@ -7354,7 +7354,7 @@
    "horas_completo": 66.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:56+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:17+00:00"
  },
  {
   "id": 394,
@@ -7369,10 +7369,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 11.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/214490/",
@@ -7399,7 +7399,7 @@
    "horas_completo": 34.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:57+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:18+00:00"
  },
  {
   "id": 395,
@@ -7414,10 +7414,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 3.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/307780/",
@@ -7444,7 +7444,7 @@
    "horas_completo": 69.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:58+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:19+00:00"
  },
  {
   "id": 396,
@@ -7460,10 +7460,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/920210/",
@@ -7490,7 +7490,7 @@
    "horas_completo": 90.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:29:59+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:20+00:00"
  },
  {
   "id": 397,
@@ -7505,10 +7505,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 2.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/234140/",
@@ -7532,10 +7532,10 @@
   },
   "hltb": {
    "horas_main": 20.1,
-   "horas_completo": 61.6,
+   "horas_completo": 61.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:00+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:21+00:00"
  },
  {
   "id": 398,
@@ -7550,10 +7550,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1237950/",
@@ -7580,7 +7580,7 @@
    "horas_completo": 68.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:01+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:28+00:00"
  },
  {
   "id": 399,
@@ -7595,10 +7595,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 1.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 95,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1238840/",
@@ -7625,7 +7625,7 @@
    "horas_completo": 27.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:02+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:23+00:00"
  },
  {
   "id": 400,
@@ -7640,10 +7640,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 2.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 95,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1238810/",
@@ -7670,7 +7670,7 @@
    "horas_completo": 37.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:24+00:00"
  },
  {
   "id": 401,
@@ -7685,10 +7685,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 4.49,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1237970/",
@@ -7715,7 +7715,7 @@
    "horas_completo": 16.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:04+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:25+00:00"
  },
  {
   "id": 402,
@@ -7730,10 +7730,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 3.49,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 95,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1222680/",
@@ -7760,7 +7760,7 @@
    "horas_completo": 51.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:05+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:26+00:00"
  },
  {
   "id": 403,
@@ -7775,10 +7775,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 2.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1225570/",
@@ -7805,7 +7805,7 @@
    "horas_completo": 13.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:06+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:27+00:00"
  },
  {
   "id": 404,
@@ -7820,10 +7820,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1151340/",
@@ -7850,7 +7850,7 @@
    "horas_completo": 317.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:07+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:28+00:00"
  },
  {
   "id": 405,
@@ -7865,10 +7865,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/268050/",
@@ -7895,7 +7895,7 @@
    "horas_completo": 41.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:08+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:29+00:00"
  },
  {
   "id": 406,
@@ -7910,10 +7910,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/601430/",
@@ -7940,7 +7940,7 @@
    "horas_completo": 28.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:09+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:37+00:00"
  },
  {
   "id": 407,
@@ -7955,10 +7955,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 69.99,
+    "precio_actual": 41.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2677660/",
@@ -7985,7 +7985,7 @@
    "horas_completo": 39.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:10+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:31+00:00"
  },
  {
   "id": 408,
@@ -8000,10 +8000,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 11.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1817230/",
@@ -8030,7 +8030,7 @@
    "horas_completo": 60.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:11+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:32+00:00"
  },
  {
   "id": 409,
@@ -8045,10 +8045,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 24.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/3017860/",
@@ -8075,7 +8075,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:12+00:00"
+  "ultima_actualizacion": "2026-12-17T21:53:33+00:00"
  },
  {
   "id": 410,
@@ -8090,10 +8090,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 5.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1030840/",
@@ -8120,7 +8120,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:51+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:10+00:00"
  },
  {
   "id": 411,
@@ -8135,10 +8135,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 2.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/268500/",
@@ -8165,7 +8165,7 @@
    "horas_completo": 89.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:54+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:12+00:00"
  },
  {
   "id": 412,
@@ -8181,10 +8181,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/368260/",
@@ -8211,7 +8211,7 @@
    "horas_completo": 97.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:56+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:15+00:00"
  },
  {
   "id": 413,
@@ -8256,7 +8256,7 @@
    "horas_completo": 46.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:58+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:18+00:00"
  },
  {
   "id": 414,
@@ -8272,10 +8272,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 14.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 25,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1030300/",
@@ -8302,7 +8302,7 @@
    "horas_completo": 65.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:52+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:12+00:00"
  },
  {
   "id": 415,
@@ -8347,7 +8347,7 @@
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:53+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:14+00:00"
  },
  {
   "id": 416,
@@ -8392,7 +8392,7 @@
    "horas_completo": 191.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:55+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:14+00:00"
  },
  {
   "id": 417,
@@ -8407,10 +8407,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 8.24,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/632360/",
@@ -8437,7 +8437,7 @@
    "horas_completo": 148.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:57+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:17+00:00"
  },
  {
   "id": 418,
@@ -8452,10 +8452,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 2.99,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/311690/",
@@ -8482,7 +8482,7 @@
    "horas_completo": 159.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:30:59+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:17+00:00"
  },
  {
   "id": 419,
@@ -8497,10 +8497,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 29.99,
+    "precio_actual": 2.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/972660/",
@@ -8527,7 +8527,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:00+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:19+00:00"
  },
  {
   "id": 420,
@@ -8542,10 +8542,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 2.99,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/683320/",
@@ -8572,7 +8572,7 @@
    "horas_completo": 6.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:02+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:21+00:00"
  },
  {
   "id": 421,
@@ -8587,10 +8587,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 2.99,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/638230/",
@@ -8617,7 +8617,7 @@
    "horas_completo": 5.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:02+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:22+00:00"
  },
  {
   "id": 422,
@@ -8632,10 +8632,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/384190/",
@@ -8662,7 +8662,7 @@
    "horas_completo": 4.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:23+00:00"
  },
  {
   "id": 423,
@@ -8707,7 +8707,7 @@
    "horas_completo": 5.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:04+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:23+00:00"
  },
  {
   "id": 424,
@@ -8722,10 +8722,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/481510/",
@@ -8752,7 +8752,7 @@
    "horas_completo": 24.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:05+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:24+00:00"
  },
  {
   "id": 425,
@@ -8768,10 +8768,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1868140/",
@@ -8798,7 +8798,7 @@
    "horas_completo": 51.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:06+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:25+00:00"
  },
  {
   "id": 426,
@@ -8814,10 +8814,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 14.99,
+    "precio_actual": 11.99,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 20,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2379780/",
@@ -8844,7 +8844,7 @@
    "horas_completo": 250.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:07+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:26+00:00"
  },
  {
   "id": 427,
@@ -8859,10 +8859,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 17.49,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/813230/",
@@ -8889,7 +8889,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:08+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:28+00:00"
  },
  {
   "id": 428,
@@ -8905,10 +8905,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1533420/",
@@ -8935,7 +8935,7 @@
    "horas_completo": 24.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:09+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:29+00:00"
  },
  {
   "id": 429,
@@ -8951,10 +8951,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1497440/",
@@ -8981,7 +8981,7 @@
    "horas_completo": 5.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:10+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:30+00:00"
  },
  {
   "id": 430,
@@ -9027,7 +9027,7 @@
    "horas_completo": 20.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:11+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:31+00:00"
  },
  {
   "id": 431,
@@ -9073,7 +9073,7 @@
    "horas_completo": 32.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:12+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:32+00:00"
  },
  {
   "id": 432,
@@ -9118,7 +9118,7 @@
    "horas_completo": 131.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:13+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:32+00:00"
  },
  {
   "id": 433,
@@ -9134,10 +9134,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/962130/",
@@ -9164,7 +9164,7 @@
    "horas_completo": 110.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:14+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:34+00:00"
  },
  {
   "id": 434,
@@ -9179,10 +9179,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1172620/",
@@ -9209,7 +9209,7 @@
    "horas_completo": 769.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:15+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:35+00:00"
  },
  {
   "id": 435,
@@ -9224,10 +9224,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1551360/",
@@ -9254,7 +9254,7 @@
    "horas_completo": 143.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:16+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:36+00:00"
  },
  {
   "id": 436,
@@ -9270,10 +9270,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/934700/",
@@ -9301,7 +9301,7 @@
    "horas_completo": 39.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:17+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:37+00:00"
  },
  {
   "id": 437,
@@ -9317,10 +9317,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1448440/",
@@ -9347,7 +9347,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:18+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:38+00:00"
  },
  {
   "id": 438,
@@ -9392,7 +9392,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:19+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:39+00:00"
  },
  {
   "id": 439,
@@ -9407,10 +9407,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/210970/",
@@ -9437,7 +9437,7 @@
    "horas_completo": 37.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:20+00:00"
+  "ultima_actualizacion": "2026-12-17T21:54:40+00:00"
  },
  {
   "id": 440,
@@ -9452,10 +9452,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 13.39,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 33,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/653530/",
@@ -9482,7 +9482,7 @@
    "horas_completo": 10.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:58+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:18+00:00"
  },
  {
   "id": 441,
@@ -9498,10 +9498,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/752590/",
@@ -9528,7 +9528,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:32:01+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:20+00:00"
  },
  {
   "id": 442,
@@ -9543,10 +9543,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 49.99,
+    "precio_actual": 14.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1182900/",
@@ -9573,7 +9573,7 @@
    "horas_completo": 27.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:32:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:23+00:00"
  },
  {
   "id": 443,
@@ -9588,10 +9588,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/1222140/",
@@ -9618,7 +9618,7 @@
    "horas_completo": 32.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:32:04+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:24+00:00"
  },
  {
   "id": 444,
@@ -9633,10 +9633,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 0.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 95,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/960910/",
@@ -9663,7 +9663,7 @@
    "horas_completo": 22.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:31:59+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:19+00:00"
  },
  {
   "id": 445,
@@ -9678,10 +9678,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/2172010/",
@@ -9708,7 +9708,7 @@
    "horas_completo": 18.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:32:00+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:21+00:00"
  },
  {
   "id": 446,
@@ -9723,10 +9723,10 @@
   "tiendas": [
    {
     "tienda": "Steam",
-    "precio_actual": 19.99,
+    "precio_actual": 13.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PC",
     "url": "https://store.steampowered.com/app/739630/",
@@ -9753,6 +9753,6 @@
    "horas_completo": 153.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-17T12:32:03+00:00"
+  "ultima_actualizacion": "2026-12-17T21:55:22+00:00"
  }
 ]
