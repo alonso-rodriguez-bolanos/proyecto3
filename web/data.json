@@ -43,7 +43,7 @@
    "horas_completo": 95.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:27+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:18+00:00"
  },
  {
   "id": 2,
@@ -89,7 +89,7 @@
    "horas_completo": 175.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:34+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:16+00:00"
  },
  {
   "id": 3,
@@ -134,7 +134,7 @@
    "horas_completo": 196.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:26+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:17+00:00"
  },
  {
   "id": 4,
@@ -177,10 +177,10 @@
   },
   "hltb": {
    "horas_main": 32.0,
-   "horas_completo": 89.8,
+   "horas_completo": 89.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:25+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:17+00:00"
  },
  {
   "id": 5,
@@ -206,10 +206,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/234567",
@@ -225,7 +225,7 @@
    "horas_completo": 109.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:39+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:19+00:00"
  },
  {
   "id": 6,
@@ -252,10 +252,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 38.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 35,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10000333",
@@ -271,7 +271,7 @@
    "horas_completo": 136.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:28+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:20+00:00"
  },
  {
   "id": 7,
@@ -316,7 +316,7 @@
    "horas_completo": 100.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:29+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:21+00:00"
  },
  {
   "id": 8,
@@ -342,10 +342,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/232898",
@@ -361,7 +361,7 @@
    "horas_completo": 69.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:31+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:22+00:00"
  },
  {
   "id": 9,
@@ -406,7 +406,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:32+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:23+00:00"
  },
  {
   "id": 10,
@@ -433,10 +433,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 29.39,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 58,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10001850",
@@ -452,7 +452,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:33+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:24+00:00"
  },
  {
   "id": 11,
@@ -497,7 +497,7 @@
    "horas_completo": 44.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:34+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:25+00:00"
  },
  {
   "id": 12,
@@ -543,7 +543,7 @@
    "horas_completo": 18.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:34+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:26+00:00"
  },
  {
   "id": 13,
@@ -588,7 +588,7 @@
    "horas_completo": 28.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:35+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:27+00:00"
  },
  {
   "id": 14,
@@ -629,11 +629,11 @@
    "ok": true
   },
   "hltb": {
-   "horas_main": 29.0,
+   "horas_main": 28.9,
    "horas_completo": 75.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:39+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:28+00:00"
  },
  {
   "id": 15,
@@ -659,10 +659,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 29.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10000886",
@@ -678,7 +678,7 @@
    "horas_completo": 119.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:37+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:29+00:00"
  },
  {
   "id": 16,
@@ -724,7 +724,7 @@
    "horas_completo": 62.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:38+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:30+00:00"
  },
  {
   "id": 17,
@@ -769,7 +769,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:39+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:31+00:00"
  },
  {
   "id": 18,
@@ -814,7 +814,7 @@
    "horas_completo": 45.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:40+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:32+00:00"
  },
  {
   "id": 19,
@@ -859,7 +859,7 @@
    "horas_completo": 52.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:41+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:33+00:00"
  },
  {
   "id": 20,
@@ -885,10 +885,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/229018",
@@ -904,7 +904,7 @@
    "horas_completo": 65.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:34+00:00"
  },
  {
   "id": 21,
@@ -949,7 +949,7 @@
    "horas_completo": 111.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:43+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:35+00:00"
  },
  {
   "id": 22,
@@ -994,7 +994,7 @@
    "horas_completo": 63.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:44+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:36+00:00"
  },
  {
   "id": 23,
@@ -1039,7 +1039,7 @@
    "horas_completo": 18.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:37+00:00"
  },
  {
   "id": 24,
@@ -1066,10 +1066,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 54.09,
-    "precio_regular": 54.09,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "precio_actual": 25.19,
+    "precio_regular": 59.99,
+    "en_oferta": true,
+    "descuento_pct": 58,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10000177",
@@ -1085,7 +1085,7 @@
    "horas_completo": 34.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:38+00:00"
  },
  {
   "id": 25,
@@ -1130,7 +1130,7 @@
    "horas_completo": 88.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:47+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:39+00:00"
  },
  {
   "id": 26,
@@ -1156,10 +1156,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 29.39,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 58,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006891",
@@ -1175,7 +1175,7 @@
    "horas_completo": 57.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:48+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:40+00:00"
  },
  {
   "id": 27,
@@ -1220,7 +1220,7 @@
    "horas_completo": 68.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:49+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:41+00:00"
  },
  {
   "id": 28,
@@ -1246,10 +1246,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 45.49,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 35,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10007460",
@@ -1262,10 +1262,10 @@
   },
   "hltb": {
    "horas_main": 73.2,
-   "horas_completo": 181.2,
+   "horas_completo": 181.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:50+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:42+00:00"
  },
  {
   "id": 29,
@@ -1291,10 +1291,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/230955",
@@ -1310,7 +1310,7 @@
    "horas_completo": 203.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:51+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:43+00:00"
  },
  {
   "id": 30,
@@ -1356,7 +1356,7 @@
    "horas_completo": 160.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:06:52+00:00"
+  "ultima_actualizacion": "2026-12-21T14:16:44+00:00"
  },
  {
   "id": 31,
@@ -1402,7 +1402,7 @@
    "horas_completo": 65.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:31+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:23+00:00"
  },
  {
   "id": 32,
@@ -1448,7 +1448,7 @@
    "horas_completo": 36.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:32+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:24+00:00"
  },
  {
   "id": 33,
@@ -1494,7 +1494,7 @@
    "horas_completo": 20.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:35+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:26+00:00"
  },
  {
   "id": 34,
@@ -1540,7 +1540,7 @@
    "horas_completo": 38.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:37+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:29+00:00"
  },
  {
   "id": 35,
@@ -1586,7 +1586,7 @@
    "horas_completo": 28.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:32+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:25+00:00"
  },
  {
   "id": 36,
@@ -1631,7 +1631,7 @@
    "horas_completo": 429.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:37+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:27+00:00"
  },
  {
   "id": 37,
@@ -1677,7 +1677,7 @@
    "horas_completo": 187.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:34+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:28+00:00"
  },
  {
   "id": 38,
@@ -1722,7 +1722,7 @@
    "horas_completo": 115.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:30+00:00"
  },
  {
   "id": 39,
@@ -1768,7 +1768,7 @@
    "horas_completo": 78.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:38+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:31+00:00"
  },
  {
   "id": 40,
@@ -1814,7 +1814,7 @@
    "horas_completo": 71.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:39+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:32+00:00"
  },
  {
   "id": 41,
@@ -1840,10 +1840,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 23.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006270",
@@ -1859,7 +1859,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:40+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:33+00:00"
  },
  {
   "id": 42,
@@ -1905,7 +1905,7 @@
    "horas_completo": 140.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:41+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:34+00:00"
  },
  {
   "id": 43,
@@ -1951,7 +1951,7 @@
    "horas_completo": 100.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:35+00:00"
  },
  {
   "id": 44,
@@ -1977,10 +1977,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/217551",
@@ -1996,7 +1996,7 @@
    "horas_completo": 61.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:43+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:36+00:00"
  },
  {
   "id": 45,
@@ -2022,10 +2022,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/228744",
@@ -2041,7 +2041,7 @@
    "horas_completo": 85.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:44+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:37+00:00"
  },
  {
   "id": 46,
@@ -2067,10 +2067,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002100",
@@ -2086,7 +2086,7 @@
    "horas_completo": 82.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:38+00:00"
  },
  {
   "id": 47,
@@ -2131,7 +2131,7 @@
    "horas_completo": 162.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:39+00:00"
  },
  {
   "id": 48,
@@ -2176,7 +2176,7 @@
    "horas_completo": 129.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:47+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:40+00:00"
  },
  {
   "id": 49,
@@ -2221,7 +2221,7 @@
    "horas_completo": 65.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:48+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:41+00:00"
  },
  {
   "id": 50,
@@ -2247,10 +2247,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/231477",
@@ -2266,7 +2266,7 @@
    "horas_completo": 39.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:49+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:42+00:00"
  },
  {
   "id": 51,
@@ -2311,7 +2311,7 @@
    "horas_completo": 91.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:50+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:43+00:00"
  },
  {
   "id": 52,
@@ -2356,7 +2356,7 @@
    "horas_completo": 173.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:51+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:44+00:00"
  },
  {
   "id": 53,
@@ -2401,7 +2401,7 @@
    "horas_completo": 28.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:52+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:45+00:00"
  },
  {
   "id": 54,
@@ -2446,7 +2446,7 @@
    "horas_completo": 4.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:54+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:46+00:00"
  },
  {
   "id": 55,
@@ -2473,10 +2473,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 12.49,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/229826",
@@ -2492,7 +2492,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:55+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:47+00:00"
  },
  {
   "id": 56,
@@ -2519,10 +2519,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002292",
@@ -2538,7 +2538,7 @@
    "horas_completo": 48.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:49+00:00"
  },
  {
   "id": 57,
@@ -2565,10 +2565,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10003808",
@@ -2584,7 +2584,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:00+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:52+00:00"
  },
  {
   "id": 58,
@@ -2630,7 +2630,7 @@
    "horas_completo": 21.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:58+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:50+00:00"
  },
  {
   "id": 59,
@@ -2676,7 +2676,7 @@
    "horas_completo": 22.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:07:58+00:00"
+  "ultima_actualizacion": "2026-12-21T14:17:51+00:00"
  },
  {
   "id": 60,
@@ -2722,7 +2722,7 @@
    "horas_completo": 16.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:37+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:31+00:00"
  },
  {
   "id": 61,
@@ -2767,7 +2767,7 @@
    "horas_completo": 7.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:40+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:32+00:00"
  },
  {
   "id": 62,
@@ -2793,10 +2793,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 29.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005449",
@@ -2812,7 +2812,7 @@
    "horas_completo": 16.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:43+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:35+00:00"
  },
  {
   "id": 63,
@@ -2839,10 +2839,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006052",
@@ -2858,7 +2858,7 @@
    "horas_completo": 58.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:44+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:37+00:00"
  },
  {
   "id": 64,
@@ -2885,10 +2885,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 6.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232447",
@@ -2904,7 +2904,7 @@
    "horas_completo": 72.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:38+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:33+00:00"
  },
  {
   "id": 65,
@@ -2949,7 +2949,7 @@
    "horas_completo": 31.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:40+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:34+00:00"
  },
  {
   "id": 66,
@@ -2994,7 +2994,7 @@
    "horas_completo": 55.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:36+00:00"
  },
  {
   "id": 67,
@@ -3039,7 +3039,7 @@
    "horas_completo": 138.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:38+00:00"
  },
  {
   "id": 68,
@@ -3084,7 +3084,7 @@
    "horas_completo": 78.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:45+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:39+00:00"
  },
  {
   "id": 69,
@@ -3111,10 +3111,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10000237",
@@ -3130,7 +3130,7 @@
    "horas_completo": 153.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:40+00:00"
  },
  {
   "id": 70,
@@ -3175,7 +3175,7 @@
    "horas_completo": 145.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:47+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:41+00:00"
  },
  {
   "id": 71,
@@ -3202,10 +3202,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 14.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004865",
@@ -3221,7 +3221,7 @@
    "horas_completo": 30.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:48+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:42+00:00"
  },
  {
   "id": 72,
@@ -3248,10 +3248,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 14.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/233961",
@@ -3267,7 +3267,7 @@
    "horas_completo": 65.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:49+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:43+00:00"
  },
  {
   "id": 73,
@@ -3312,7 +3312,7 @@
    "horas_completo": 47.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:57+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:44+00:00"
  },
  {
   "id": 74,
@@ -3338,10 +3338,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 7.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/216759",
@@ -3357,7 +3357,7 @@
    "horas_completo": 46.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:51+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:45+00:00"
  },
  {
   "id": 75,
@@ -3384,10 +3384,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 27.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10000248",
@@ -3403,7 +3403,7 @@
    "horas_completo": 260.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:52+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:46+00:00"
  },
  {
   "id": 76,
@@ -3430,10 +3430,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 3.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/231819",
@@ -3449,7 +3449,7 @@
    "horas_completo": 38.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:53+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:47+00:00"
  },
  {
   "id": 77,
@@ -3475,10 +3475,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/200472",
@@ -3494,7 +3494,7 @@
    "horas_completo": 51.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:55+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:48+00:00"
  },
  {
   "id": 78,
@@ -3520,10 +3520,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/216695",
@@ -3539,7 +3539,7 @@
    "horas_completo": 57.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:03+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:49+00:00"
  },
  {
   "id": 79,
@@ -3565,10 +3565,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 7.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004911",
@@ -3584,7 +3584,7 @@
    "horas_completo": 60.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:50+00:00"
  },
  {
   "id": 80,
@@ -3629,7 +3629,7 @@
    "horas_completo": 61.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:57+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:51+00:00"
  },
  {
   "id": 81,
@@ -3656,10 +3656,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 9.89,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232624",
@@ -3675,7 +3675,7 @@
    "horas_completo": 29.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:08:58+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:52+00:00"
  },
  {
   "id": 82,
@@ -3720,7 +3720,7 @@
    "horas_completo": 27.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:00+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:54+00:00"
  },
  {
   "id": 83,
@@ -3765,7 +3765,7 @@
    "horas_completo": 34.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:02+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:57+00:00"
  },
  {
   "id": 84,
@@ -3791,10 +3791,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 5.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/224929",
@@ -3810,7 +3810,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:01+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:55+00:00"
  },
  {
   "id": 85,
@@ -3855,7 +3855,7 @@
    "horas_completo": 46.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:03+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:56+00:00"
  },
  {
   "id": 86,
@@ -3900,7 +3900,7 @@
    "horas_completo": 36.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:04+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:58+00:00"
  },
  {
   "id": 87,
@@ -3945,7 +3945,7 @@
    "horas_completo": 40.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:05+00:00"
+  "ultima_actualizacion": "2026-12-21T14:18:59+00:00"
  },
  {
   "id": 88,
@@ -3972,10 +3972,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/227478",
@@ -3991,7 +3991,7 @@
    "horas_completo": 85.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:06+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:00+00:00"
  },
  {
   "id": 89,
@@ -4037,7 +4037,7 @@
    "horas_completo": 52.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:44+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:39+00:00"
  },
  {
   "id": 90,
@@ -4064,10 +4064,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 29.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/product/UP0700-PPSA06774_00-ARMOREDCORE60000",
@@ -4083,7 +4083,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:46+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:41+00:00"
  },
  {
   "id": 91,
@@ -4109,10 +4109,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 41.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10007144",
@@ -4128,7 +4128,7 @@
    "horas_completo": 67.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:48+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:42+00:00"
  },
  {
   "id": 92,
@@ -4155,10 +4155,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.09,
-    "precio_regular": 24.09,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "precio_actual": 9.99,
+    "precio_regular": 24.99,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004484",
@@ -4174,7 +4174,7 @@
    "horas_completo": 30.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:50+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:45+00:00"
  },
  {
   "id": 93,
@@ -4220,7 +4220,7 @@
    "horas_completo": 58.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:49+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:40+00:00"
  },
  {
   "id": 94,
@@ -4265,7 +4265,7 @@
    "horas_completo": 206.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:48+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:43+00:00"
  },
  {
   "id": 95,
@@ -4292,10 +4292,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/216600",
@@ -4311,7 +4311,7 @@
    "horas_completo": 155.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:44+00:00"
  },
  {
   "id": 96,
@@ -4338,10 +4338,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 7.49,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232883",
@@ -4354,10 +4354,10 @@
   },
   "hltb": {
    "horas_main": 29.6,
-   "horas_completo": 51.6,
+   "horas_completo": 51.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:51+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:46+00:00"
  },
  {
   "id": 97,
@@ -4383,10 +4383,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 7.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/10000039",
@@ -4402,7 +4402,7 @@
    "horas_completo": 6.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:52+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:47+00:00"
  },
  {
   "id": 98,
@@ -4428,10 +4428,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 6.24,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/231121",
@@ -4447,7 +4447,7 @@
    "horas_completo": 25.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:53+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:48+00:00"
  },
  {
   "id": 99,
@@ -4493,7 +4493,7 @@
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:54+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:49+00:00"
  },
  {
   "id": 100,
@@ -4520,10 +4520,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 14.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10001114",
@@ -4539,7 +4539,7 @@
    "horas_completo": 10.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:50+00:00"
  },
  {
   "id": 101,
@@ -4566,10 +4566,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 34.99,
+    "precio_actual": 17.49,
     "precio_regular": 34.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004226",
@@ -4585,7 +4585,7 @@
    "horas_completo": 43.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:51+00:00"
  },
  {
   "id": 102,
@@ -4631,7 +4631,7 @@
    "horas_completo": 94.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:57+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:52+00:00"
  },
  {
   "id": 103,
@@ -4658,10 +4658,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 11.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002956",
@@ -4677,7 +4677,7 @@
    "horas_completo": 26.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:58+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:53+00:00"
  },
  {
   "id": 104,
@@ -4722,7 +4722,7 @@
    "horas_completo": 19.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:09:59+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:54+00:00"
  },
  {
   "id": 106,
@@ -4749,10 +4749,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 13.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004462",
@@ -4768,7 +4768,7 @@
    "horas_completo": 118.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:00+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:55+00:00"
  },
  {
   "id": 107,
@@ -4795,10 +4795,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232859",
@@ -4814,7 +4814,7 @@
    "horas_completo": 99.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:08+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:56+00:00"
  },
  {
   "id": 108,
@@ -4859,7 +4859,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:02+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:57+00:00"
  },
  {
   "id": 109,
@@ -4886,10 +4886,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232374",
@@ -4905,7 +4905,7 @@
    "horas_completo": 102.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:04+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:58+00:00"
  },
  {
   "id": 110,
@@ -4931,10 +4931,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 6.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002958",
@@ -4950,7 +4950,7 @@
    "horas_completo": 30.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:04+00:00"
+  "ultima_actualizacion": "2026-12-21T14:19:59+00:00"
  },
  {
   "id": 111,
@@ -4996,7 +4996,7 @@
    "horas_completo": 15.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:05+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:00+00:00"
  },
  {
   "id": 112,
@@ -5022,10 +5022,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 9.89,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 67,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002848",
@@ -5042,7 +5042,7 @@
    "horas_completo": 91.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:06+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:01+00:00"
  },
  {
   "id": 113,
@@ -5068,10 +5068,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 81.29,
-    "precio_regular": 81.29,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "precio_actual": 26.99,
+    "precio_regular": 89.99,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006210",
@@ -5087,7 +5087,7 @@
    "horas_completo": 149.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:07+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:02+00:00"
  },
  {
   "id": 114,
@@ -5113,10 +5113,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 45.19,
-    "precio_regular": 45.19,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "precio_actual": 34.99,
+    "precio_regular": 49.99,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/product/EP7579-PPSA17599_00-EXP33000000PS5EU",
@@ -5129,10 +5129,10 @@
   },
   "hltb": {
    "horas_main": 29.3,
-   "horas_completo": 68.9,
+   "horas_completo": 69.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:08+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": 115,
@@ -5158,10 +5158,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 19.59,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 72,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/product/UP0101-PPSA08710_00-MAINGAME00000000",
@@ -5177,7 +5177,7 @@
    "horas_completo": 32.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:09+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:04+00:00"
  },
  {
   "id": 346,
@@ -5203,10 +5203,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 27.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10009909",
@@ -5222,7 +5222,7 @@
    "horas_completo": 100.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:11+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:06+00:00"
  },
  {
   "id": 347,
@@ -5248,10 +5248,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/222066",
@@ -5267,7 +5267,7 @@
    "horas_completo": 86.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:12+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:07+00:00"
  },
  {
   "id": 348,
@@ -5312,7 +5312,7 @@
    "horas_completo": 29.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:13+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:08+00:00"
  },
  {
   "id": 349,
@@ -5339,10 +5339,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232581",
@@ -5358,7 +5358,7 @@
    "horas_completo": 50.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:14+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:09+00:00"
  },
  {
   "id": 350,
@@ -5404,7 +5404,7 @@
    "horas_completo": 62.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:53+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:47+00:00"
  },
  {
   "id": 351,
@@ -5450,7 +5450,7 @@
    "horas_completo": 31.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:55+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:49+00:00"
  },
  {
   "id": 352,
@@ -5495,7 +5495,7 @@
    "horas_completo": 66.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:56+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:52+00:00"
  },
  {
   "id": 353,
@@ -5540,7 +5540,7 @@
    "horas_completo": 86.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:57+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:53+00:00"
  },
  {
   "id": 354,
@@ -5566,10 +5566,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/232116",
@@ -5585,7 +5585,7 @@
    "horas_completo": 51.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:57+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:48+00:00"
  },
  {
   "id": 355,
@@ -5611,10 +5611,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/232115",
@@ -5630,7 +5630,7 @@
    "horas_completo": 35.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:10:59+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:50+00:00"
  },
  {
   "id": 356,
@@ -5675,7 +5675,7 @@
    "horas_completo": 36.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:00+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:51+00:00"
  },
  {
   "id": 357,
@@ -5720,7 +5720,7 @@
    "horas_completo": 94.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:05+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:54+00:00"
  },
  {
   "id": 358,
@@ -5765,7 +5765,7 @@
    "horas_completo": 113.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:08+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:55+00:00"
  },
  {
   "id": 359,
@@ -5810,7 +5810,7 @@
    "horas_completo": 18.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:03+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:56+00:00"
  },
  {
   "id": 360,
@@ -5836,10 +5836,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/10007583",
@@ -5855,7 +5855,7 @@
    "horas_completo": 139.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:09+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:57+00:00"
  },
  {
   "id": 361,
@@ -5900,7 +5900,7 @@
    "horas_completo": 68.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:05+00:00"
+  "ultima_actualizacion": "2026-12-21T14:20:58+00:00"
  },
  {
   "id": 362,
@@ -5942,10 +5942,10 @@
   },
   "hltb": {
    "horas_main": 35.5,
-   "horas_completo": 102.0,
+   "horas_completo": 101.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:16+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:02+00:00"
  },
  {
   "id": 363,
@@ -5991,7 +5991,7 @@
    "horas_completo": 74.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:09+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:00+00:00"
  },
  {
   "id": 364,
@@ -6036,7 +6036,7 @@
    "horas_completo": 152.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:11+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:01+00:00"
  },
  {
   "id": 365,
@@ -6062,10 +6062,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/228726",
@@ -6081,7 +6081,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:10+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:02+00:00"
  },
  {
   "id": 366,
@@ -6127,7 +6127,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:11+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:03+00:00"
  },
  {
   "id": 367,
@@ -6153,10 +6153,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 29.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10007902",
@@ -6172,7 +6172,7 @@
    "horas_completo": 44.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:12+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:04+00:00"
  },
  {
   "id": 368,
@@ -6217,7 +6217,7 @@
    "horas_completo": 62.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:13+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:05+00:00"
  },
  {
   "id": 369,
@@ -6262,7 +6262,7 @@
    "horas_completo": 9.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:16+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:06+00:00"
  },
  {
   "id": 370,
@@ -6307,7 +6307,7 @@
    "horas_completo": 8.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:15+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:07+00:00"
  },
  {
   "id": 371,
@@ -6353,7 +6353,7 @@
    "horas_completo": 60.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:16+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:08+00:00"
  },
  {
   "id": 372,
@@ -6398,7 +6398,7 @@
    "horas_completo": 19.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:17+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:09+00:00"
  },
  {
   "id": 373,
@@ -6443,7 +6443,7 @@
    "horas_completo": 160.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:18+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:10+00:00"
  },
  {
   "id": 374,
@@ -6488,7 +6488,7 @@
    "horas_completo": 105.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:26+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:11+00:00"
  },
  {
   "id": 375,
@@ -6514,10 +6514,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 20.99,
+    "precio_actual": 6.29,
     "precio_regular": 20.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/229479",
@@ -6533,7 +6533,7 @@
    "horas_completo": 81.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:20+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:12+00:00"
  },
  {
   "id": 376,
@@ -6579,7 +6579,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:21+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:13+00:00"
  },
  {
   "id": 377,
@@ -6605,10 +6605,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 19.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/231073",
@@ -6624,7 +6624,7 @@
    "horas_completo": 127.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:27+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:14+00:00"
  },
  {
   "id": 378,
@@ -6670,7 +6670,7 @@
    "horas_completo": 13.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:23+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:15+00:00"
  },
  {
   "id": 379,
@@ -6697,10 +6697,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 8.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/234665",
@@ -6716,7 +6716,7 @@
    "horas_completo": 26.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:11:24+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:16+00:00"
  },
  {
   "id": 380,
@@ -6761,7 +6761,7 @@
    "horas_completo": 57.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:06+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:56+00:00"
  },
  {
   "id": 381,
@@ -6788,10 +6788,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 6.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 65,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/235238",
@@ -6807,7 +6807,7 @@
    "horas_completo": 103.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:04+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:57+00:00"
  },
  {
   "id": 382,
@@ -6833,10 +6833,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/217751",
@@ -6852,7 +6852,7 @@
    "horas_completo": 84.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:07+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:59+00:00"
  },
  {
   "id": 383,
@@ -6878,10 +6878,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/228780",
@@ -6897,7 +6897,7 @@
    "horas_completo": 80.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:09+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:00+00:00"
  },
  {
   "id": 384,
@@ -6924,10 +6924,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 9.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10008306",
@@ -6940,10 +6940,10 @@
   },
   "hltb": {
    "horas_main": 12.6,
-   "horas_completo": 33.3,
+   "horas_completo": 33.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:12+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:58+00:00"
  },
  {
   "id": 385,
@@ -6970,10 +6970,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 11.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002616",
@@ -6989,7 +6989,7 @@
    "horas_completo": 108.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:08+00:00"
+  "ultima_actualizacion": "2026-12-21T14:21:59+00:00"
  },
  {
   "id": 386,
@@ -7034,7 +7034,7 @@
    "horas_completo": 20.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:10+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:02+00:00"
  },
  {
   "id": 387,
@@ -7061,10 +7061,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 12.49,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10008755",
@@ -7080,7 +7080,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:11+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:03+00:00"
  },
  {
   "id": 388,
@@ -7106,10 +7106,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/10000672",
@@ -7125,7 +7125,7 @@
    "horas_completo": 70.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:12+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:04+00:00"
  },
  {
   "id": 389,
@@ -7151,10 +7151,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 9.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 50,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/10003382",
@@ -7170,7 +7170,7 @@
    "horas_completo": 132.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:13+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:05+00:00"
  },
  {
   "id": 390,
@@ -7197,10 +7197,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 25.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 35,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10001029",
@@ -7216,7 +7216,7 @@
    "horas_completo": 109.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:14+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:06+00:00"
  },
  {
   "id": 391,
@@ -7263,7 +7263,7 @@
    "horas_completo": 115.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:15+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:07+00:00"
  },
  {
   "id": 392,
@@ -7308,7 +7308,7 @@
    "horas_completo": 127.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:16+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:08+00:00"
  },
  {
   "id": 393,
@@ -7354,7 +7354,7 @@
    "horas_completo": 66.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:17+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:09+00:00"
  },
  {
   "id": 394,
@@ -7399,7 +7399,7 @@
    "horas_completo": 34.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:18+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:10+00:00"
  },
  {
   "id": 395,
@@ -7425,10 +7425,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/202943",
@@ -7444,7 +7444,7 @@
    "horas_completo": 69.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:19+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:11+00:00"
  },
  {
   "id": 396,
@@ -7471,10 +7471,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 5.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/232847",
@@ -7490,7 +7490,7 @@
    "horas_completo": 90.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:20+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:12+00:00"
  },
  {
   "id": 397,
@@ -7516,10 +7516,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/202765",
@@ -7535,7 +7535,7 @@
    "horas_completo": 61.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:21+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:12+00:00"
  },
  {
   "id": 398,
@@ -7580,7 +7580,7 @@
    "horas_completo": 68.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:23+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:14+00:00"
  },
  {
   "id": 399,
@@ -7606,10 +7606,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/221824",
@@ -7625,7 +7625,7 @@
    "horas_completo": 27.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:23+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:15+00:00"
  },
  {
   "id": 400,
@@ -7651,10 +7651,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 5.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/227326",
@@ -7670,7 +7670,7 @@
    "horas_completo": 37.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:24+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:16+00:00"
  },
  {
   "id": 401,
@@ -7715,7 +7715,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:25+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:17+00:00"
  },
  {
   "id": 402,
@@ -7760,7 +7760,7 @@
    "horas_completo": 51.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:26+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:18+00:00"
  },
  {
   "id": 403,
@@ -7786,10 +7786,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/231650",
@@ -7805,7 +7805,7 @@
    "horas_completo": 13.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:27+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:19+00:00"
  },
  {
   "id": 404,
@@ -7850,7 +7850,7 @@
    "horas_completo": 317.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:28+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:20+00:00"
  },
  {
   "id": 405,
@@ -7895,7 +7895,7 @@
    "horas_completo": 41.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:29+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:20+00:00"
  },
  {
   "id": 406,
@@ -7921,10 +7921,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/228861",
@@ -7940,7 +7940,7 @@
    "horas_completo": 28.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:30+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:22+00:00"
  },
  {
   "id": 407,
@@ -7966,10 +7966,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 41.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 40,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10012238",
@@ -7985,7 +7985,7 @@
    "horas_completo": 39.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:31+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:23+00:00"
  },
  {
   "id": 408,
@@ -8011,10 +8011,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 11.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10008685",
@@ -8030,7 +8030,7 @@
    "horas_completo": 60.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:32+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:24+00:00"
  },
  {
   "id": 409,
@@ -8075,7 +8075,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:12:33+00:00"
+  "ultima_actualizacion": "2026-12-21T14:22:25+00:00"
  },
  {
   "id": 410,
@@ -8101,10 +8101,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 5.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/235302",
@@ -8120,7 +8120,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:12+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:03+00:00"
  },
  {
   "id": 411,
@@ -8146,10 +8146,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 2.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 85,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/216773",
@@ -8165,7 +8165,7 @@
    "horas_completo": 89.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:14+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:06+00:00"
  },
  {
   "id": 412,
@@ -8192,10 +8192,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 69.99,
+    "precio_actual": 6.99,
     "precio_regular": 69.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002129",
@@ -8211,7 +8211,7 @@
    "horas_completo": 97.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:15+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:08+00:00"
  },
  {
   "id": 413,
@@ -8237,10 +8237,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 19.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006164",
@@ -8256,7 +8256,7 @@
    "horas_completo": 46.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:20+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:10+00:00"
  },
  {
   "id": 414,
@@ -8283,10 +8283,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 14.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 25,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005908",
@@ -8302,7 +8302,7 @@
    "horas_completo": 65.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:13+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:04+00:00"
  },
  {
   "id": 415,
@@ -8328,10 +8328,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 14.99,
+    "precio_actual": 9.89,
     "precio_regular": 14.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 34,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/228887",
@@ -8343,11 +8343,11 @@
    "ok": true
   },
   "hltb": {
-   "horas_main": 7.0,
+   "horas_main": 7.1,
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:16+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:06+00:00"
  },
  {
   "id": 416,
@@ -8392,7 +8392,7 @@
    "horas_completo": 191.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:17+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:07+00:00"
  },
  {
   "id": 417,
@@ -8437,7 +8437,7 @@
    "horas_completo": 148.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:18+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:09+00:00"
  },
  {
   "id": 418,
@@ -8482,7 +8482,7 @@
    "horas_completo": 159.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:19+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:11+00:00"
  },
  {
   "id": 419,
@@ -8527,7 +8527,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:27+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:12+00:00"
  },
  {
   "id": 420,
@@ -8553,10 +8553,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 16.99,
+    "precio_actual": 4.24,
     "precio_regular": 16.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/234650",
@@ -8572,7 +8572,7 @@
    "horas_completo": 6.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:22+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:13+00:00"
  },
  {
   "id": 421,
@@ -8617,7 +8617,7 @@
    "horas_completo": 5.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:23+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:15+00:00"
  },
  {
   "id": 422,
@@ -8643,10 +8643,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 4.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/221659",
@@ -8662,7 +8662,7 @@
    "horas_completo": 4.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:31+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:16+00:00"
  },
  {
   "id": 423,
@@ -8707,7 +8707,7 @@
    "horas_completo": 5.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:26+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:16+00:00"
  },
  {
   "id": 424,
@@ -8752,7 +8752,7 @@
    "horas_completo": 24.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:27+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:17+00:00"
  },
  {
   "id": 425,
@@ -8798,7 +8798,7 @@
    "horas_completo": 51.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:28+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:18+00:00"
  },
  {
   "id": 426,
@@ -8844,7 +8844,7 @@
    "horas_completo": 249.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:28+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:19+00:00"
  },
  {
   "id": 427,
@@ -8870,10 +8870,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 17.49,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004542",
@@ -8889,7 +8889,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:30+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:20+00:00"
  },
  {
   "id": 428,
@@ -8916,10 +8916,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10006032",
@@ -8935,7 +8935,7 @@
    "horas_completo": 24.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:31+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:22+00:00"
  },
  {
   "id": 429,
@@ -8962,10 +8962,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005446",
@@ -8981,7 +8981,7 @@
    "horas_completo": 5.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:32+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:22+00:00"
  },
  {
   "id": 430,
@@ -9008,10 +9008,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 24.99,
+    "precio_actual": 9.99,
     "precio_regular": 24.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005693",
@@ -9027,7 +9027,7 @@
    "horas_completo": 20.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:33+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:23+00:00"
  },
  {
   "id": 431,
@@ -9054,10 +9054,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 6.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 65,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004707",
@@ -9073,7 +9073,7 @@
    "horas_completo": 32.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:34+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:24+00:00"
  },
  {
   "id": 432,
@@ -9099,10 +9099,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 20.99,
     "precio_regular": 29.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10011027",
@@ -9118,7 +9118,7 @@
    "horas_completo": 131.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:35+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:25+00:00"
  },
  {
   "id": 433,
@@ -9145,10 +9145,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10008048",
@@ -9164,7 +9164,7 @@
    "horas_completo": 110.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:35+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:28+00:00"
  },
  {
   "id": 434,
@@ -9190,10 +9190,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 9.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 75,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10008884",
@@ -9209,7 +9209,7 @@
    "horas_completo": 769.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:36+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:27+00:00"
  },
  {
   "id": 435,
@@ -9235,10 +9235,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 23.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10010647",
@@ -9254,7 +9254,7 @@
    "horas_completo": 143.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:37+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:28+00:00"
  },
  {
   "id": 436,
@@ -9301,7 +9301,7 @@
    "horas_completo": 40.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:39+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:33+00:00"
  },
  {
   "id": 437,
@@ -9328,10 +9328,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 15.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 60,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10004116",
@@ -9347,7 +9347,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:40+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:30+00:00"
  },
  {
   "id": 438,
@@ -9392,7 +9392,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:41+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:31+00:00"
  },
  {
   "id": 439,
@@ -9437,7 +9437,7 @@
    "horas_completo": 37.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:13:42+00:00"
+  "ultima_actualizacion": "2026-12-21T14:23:32+00:00"
  },
  {
   "id": 440,
@@ -9482,7 +9482,7 @@
    "horas_completo": 10.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:20+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:11+00:00"
  },
  {
   "id": 441,
@@ -9509,10 +9509,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 39.99,
+    "precio_actual": 7.99,
     "precio_regular": 39.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 80,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/231037",
@@ -9528,7 +9528,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:22+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:13+00:00"
  },
  {
   "id": 442,
@@ -9554,10 +9554,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 59.99,
+    "precio_actual": 17.99,
     "precio_regular": 59.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 70,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10002255",
@@ -9573,7 +9573,7 @@
    "horas_completo": 27.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:23+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:14+00:00"
  },
  {
   "id": 443,
@@ -9618,7 +9618,7 @@
    "horas_completo": 32.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:26+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:16+00:00"
  },
  {
   "id": 444,
@@ -9663,7 +9663,7 @@
    "horas_completo": 22.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:25+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:14+00:00"
  },
  {
   "id": 445,
@@ -9708,7 +9708,7 @@
    "horas_completo": 18.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:24+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:15+00:00"
  },
  {
   "id": 446,
@@ -9734,10 +9734,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 13.99,
     "precio_regular": 19.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 30,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005673",
@@ -9753,6 +9753,6 @@
    "horas_completo": 157.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-20T21:14:25+00:00"
+  "ultima_actualizacion": "2026-12-21T14:24:17+00:00"
  }
 ]
