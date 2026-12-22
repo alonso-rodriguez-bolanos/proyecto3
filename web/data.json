@@ -43,7 +43,7 @@
    "horas_completo": 95.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:54+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:15+00:00"
  },
  {
   "id": 2,
@@ -89,7 +89,7 @@
    "horas_completo": 175.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:56+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:13+00:00"
  },
  {
   "id": 3,
@@ -131,10 +131,10 @@
   },
   "hltb": {
    "horas_main": 50.8,
-   "horas_completo": 195.9,
+   "horas_completo": 195.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:55+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:12+00:00"
  },
  {
   "id": 4,
@@ -180,7 +180,7 @@
    "horas_completo": 89.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:55+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:14+00:00"
  },
  {
   "id": 5,
@@ -225,7 +225,7 @@
    "horas_completo": 109.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:57+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:16+00:00"
  },
  {
   "id": 6,
@@ -271,7 +271,7 @@
    "horas_completo": 136.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:58+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:17+00:00"
  },
  {
   "id": 7,
@@ -316,7 +316,7 @@
    "horas_completo": 100.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:03:59+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:18+00:00"
  },
  {
   "id": 8,
@@ -361,7 +361,7 @@
    "horas_completo": 69.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:00+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:19+00:00"
  },
  {
   "id": 9,
@@ -406,7 +406,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:01+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:20+00:00"
  },
  {
   "id": 10,
@@ -452,7 +452,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:02+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:21+00:00"
  },
  {
   "id": 11,
@@ -497,7 +497,7 @@
    "horas_completo": 44.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:03+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:22+00:00"
  },
  {
   "id": 12,
@@ -543,7 +543,7 @@
    "horas_completo": 18.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:04+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:23+00:00"
  },
  {
   "id": 13,
@@ -581,17 +581,14 @@
   ],
   "metacritic": {
    "score": 90,
-   "ok": true,
-   "desactualizado": true,
-   "error": "HTTP 404",
-   "dato_de": "2026-12-21T14:16:27+00:00"
+   "ok": true
   },
   "hltb": {
    "horas_main": 17.2,
    "horas_completo": 28.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:05+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:24+00:00"
  },
  {
   "id": 14,
@@ -636,7 +633,7 @@
    "horas_completo": 75.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:06+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:25+00:00"
  },
  {
   "id": 15,
@@ -681,7 +678,7 @@
    "horas_completo": 119.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:07+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:26+00:00"
  },
  {
   "id": 16,
@@ -708,10 +705,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.39,
+    "precio_actual": 69.99,
     "precio_regular": 69.99,
-    "en_oferta": true,
-    "descuento_pct": 58,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/235227",
@@ -727,7 +724,7 @@
    "horas_completo": 62.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:08+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:27+00:00"
  },
  {
   "id": 17,
@@ -772,7 +769,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:09+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:28+00:00"
  },
  {
   "id": 18,
@@ -817,7 +814,7 @@
    "horas_completo": 45.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:10+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:29+00:00"
  },
  {
   "id": 19,
@@ -862,7 +859,7 @@
    "horas_completo": 52.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:11+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:30+00:00"
  },
  {
   "id": 20,
@@ -907,7 +904,7 @@
    "horas_completo": 65.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:12+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:31+00:00"
  },
  {
   "id": 21,
@@ -952,7 +949,7 @@
    "horas_completo": 111.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:13+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:32+00:00"
  },
  {
   "id": 22,
@@ -997,7 +994,7 @@
    "horas_completo": 63.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:14+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:33+00:00"
  },
  {
   "id": 23,
@@ -1042,7 +1039,7 @@
    "horas_completo": 18.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:15+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:34+00:00"
  },
  {
   "id": 24,
@@ -1088,7 +1085,7 @@
    "horas_completo": 34.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:16+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:35+00:00"
  },
  {
   "id": 25,
@@ -1133,7 +1130,7 @@
    "horas_completo": 88.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:17+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:36+00:00"
  },
  {
   "id": 26,
@@ -1178,7 +1175,7 @@
    "horas_completo": 57.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:18+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:37+00:00"
  },
  {
   "id": 27,
@@ -1223,7 +1220,7 @@
    "horas_completo": 68.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:19+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:38+00:00"
  },
  {
   "id": 28,
@@ -1268,7 +1265,7 @@
    "horas_completo": 181.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:20+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:39+00:00"
  },
  {
   "id": 29,
@@ -1313,7 +1310,7 @@
    "horas_completo": 203.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:21+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:40+00:00"
  },
  {
   "id": 30,
@@ -1359,7 +1356,7 @@
    "horas_completo": 160.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:04:22+00:00"
+  "ultima_actualizacion": "2026-12-22T13:30:41+00:00"
  },
  {
   "id": 31,
@@ -1405,7 +1402,7 @@
    "horas_completo": 65.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:00+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:19+00:00"
  },
  {
   "id": 32,
@@ -1451,7 +1448,7 @@
    "horas_completo": 36.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:02+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:22+00:00"
  },
  {
   "id": 33,
@@ -1497,7 +1494,7 @@
    "horas_completo": 20.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:04+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:23+00:00"
  },
  {
   "id": 34,
@@ -1543,7 +1540,7 @@
    "horas_completo": 38.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:06+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:26+00:00"
  },
  {
   "id": 35,
@@ -1589,7 +1586,7 @@
    "horas_completo": 28.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:02+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:20+00:00"
  },
  {
   "id": 36,
@@ -1634,7 +1631,7 @@
    "horas_completo": 429.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:12+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:21+00:00"
  },
  {
   "id": 37,
@@ -1680,7 +1677,7 @@
    "horas_completo": 187.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:05+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:24+00:00"
  },
  {
   "id": 38,
@@ -1725,7 +1722,7 @@
    "horas_completo": 115.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:07+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:25+00:00"
  },
  {
   "id": 39,
@@ -1752,10 +1749,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 9.99,
+    "precio_actual": 39.99,
     "precio_regular": 39.99,
-    "en_oferta": true,
-    "descuento_pct": 75,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/227315",
@@ -1771,7 +1768,7 @@
    "horas_completo": 78.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:08+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:26+00:00"
  },
  {
   "id": 40,
@@ -1798,10 +1795,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 39.99,
     "precio_regular": 39.99,
-    "en_oferta": true,
-    "descuento_pct": 50,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10001615",
@@ -1817,7 +1814,7 @@
    "horas_completo": 71.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:09+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:28+00:00"
  },
  {
   "id": 41,
@@ -1862,7 +1859,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:10+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:29+00:00"
  },
  {
   "id": 42,
@@ -1908,7 +1905,7 @@
    "horas_completo": 140.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:11+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:30+00:00"
  },
  {
   "id": 43,
@@ -1954,7 +1951,7 @@
    "horas_completo": 100.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:12+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:31+00:00"
  },
  {
   "id": 44,
@@ -1999,7 +1996,7 @@
    "horas_completo": 61.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:13+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:32+00:00"
  },
  {
   "id": 45,
@@ -2044,7 +2041,7 @@
    "horas_completo": 85.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:14+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:33+00:00"
  },
  {
   "id": 46,
@@ -2089,7 +2086,7 @@
    "horas_completo": 82.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:15+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:34+00:00"
  },
  {
   "id": 47,
@@ -2134,7 +2131,7 @@
    "horas_completo": 162.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:16+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:35+00:00"
  },
  {
   "id": 48,
@@ -2160,10 +2157,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 19.99,
+    "precio_actual": 39.99,
     "precio_regular": 39.99,
-    "en_oferta": true,
-    "descuento_pct": 50,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/product/UP0082-CUSA18600_00-0000000000000000",
@@ -2179,7 +2176,7 @@
    "horas_completo": 129.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:17+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:36+00:00"
  },
  {
   "id": 49,
@@ -2224,7 +2221,7 @@
    "horas_completo": 65.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:18+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:37+00:00"
  },
  {
   "id": 50,
@@ -2269,7 +2266,7 @@
    "horas_completo": 39.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:19+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:38+00:00"
  },
  {
   "id": 51,
@@ -2314,7 +2311,7 @@
    "horas_completo": 91.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:20+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:39+00:00"
  },
  {
   "id": 52,
@@ -2359,7 +2356,7 @@
    "horas_completo": 173.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:21+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:40+00:00"
  },
  {
   "id": 53,
@@ -2404,7 +2401,7 @@
    "horas_completo": 28.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:22+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:41+00:00"
  },
  {
   "id": 54,
@@ -2449,7 +2446,7 @@
    "horas_completo": 4.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:23+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:42+00:00"
  },
  {
   "id": 55,
@@ -2495,7 +2492,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:24+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:43+00:00"
  },
  {
   "id": 56,
@@ -2541,7 +2538,7 @@
    "horas_completo": 48.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:26+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:45+00:00"
  },
  {
   "id": 57,
@@ -2587,7 +2584,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:29+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:48+00:00"
  },
  {
   "id": 58,
@@ -2633,7 +2630,7 @@
    "horas_completo": 21.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:27+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:46+00:00"
  },
  {
   "id": 59,
@@ -2679,7 +2676,7 @@
    "horas_completo": 22.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:05:28+00:00"
+  "ultima_actualizacion": "2026-12-22T13:31:47+00:00"
  },
  {
   "id": 60,
@@ -2725,7 +2722,7 @@
    "horas_completo": 16.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:08+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:26+00:00"
  },
  {
   "id": 61,
@@ -2770,7 +2767,7 @@
    "horas_completo": 7.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:10+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:29+00:00"
  },
  {
   "id": 62,
@@ -2811,11 +2808,11 @@
    "ok": true
   },
   "hltb": {
-   "horas_main": 13.7,
+   "horas_main": 13.8,
    "horas_completo": 16.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:12+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:31+00:00"
  },
  {
   "id": 63,
@@ -2861,7 +2858,7 @@
    "horas_completo": 58.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:15+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:33+00:00"
  },
  {
   "id": 64,
@@ -2907,7 +2904,7 @@
    "horas_completo": 72.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:09+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:27+00:00"
  },
  {
   "id": 65,
@@ -2952,7 +2949,7 @@
    "horas_completo": 31.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:11+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:28+00:00"
  },
  {
   "id": 66,
@@ -2997,7 +2994,7 @@
    "horas_completo": 55.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:13+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:30+00:00"
  },
  {
   "id": 67,
@@ -3042,7 +3039,7 @@
    "horas_completo": 138.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:14+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:32+00:00"
  },
  {
   "id": 68,
@@ -3087,7 +3084,7 @@
    "horas_completo": 78.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:16+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:34+00:00"
  },
  {
   "id": 69,
@@ -3133,7 +3130,7 @@
    "horas_completo": 153.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:17+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:35+00:00"
  },
  {
   "id": 70,
@@ -3178,7 +3175,7 @@
    "horas_completo": 145.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:18+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:36+00:00"
  },
  {
   "id": 71,
@@ -3224,7 +3221,7 @@
    "horas_completo": 30.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:19+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:37+00:00"
  },
  {
   "id": 72,
@@ -3270,7 +3267,7 @@
    "horas_completo": 65.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:20+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:38+00:00"
  },
  {
   "id": 73,
@@ -3315,7 +3312,7 @@
    "horas_completo": 47.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:21+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:39+00:00"
  },
  {
   "id": 74,
@@ -3360,7 +3357,7 @@
    "horas_completo": 46.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:22+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:40+00:00"
  },
  {
   "id": 75,
@@ -3406,7 +3403,7 @@
    "horas_completo": 260.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:23+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:41+00:00"
  },
  {
   "id": 76,
@@ -3452,7 +3449,7 @@
    "horas_completo": 38.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:24+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:42+00:00"
  },
  {
   "id": 77,
@@ -3497,7 +3494,7 @@
    "horas_completo": 51.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:25+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:43+00:00"
  },
  {
   "id": 78,
@@ -3542,7 +3539,7 @@
    "horas_completo": 57.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:26+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:44+00:00"
  },
  {
   "id": 79,
@@ -3587,7 +3584,7 @@
    "horas_completo": 60.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:27+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:45+00:00"
  },
  {
   "id": 80,
@@ -3613,10 +3610,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 49.99,
+    "precio_actual": 4.99,
     "precio_regular": 49.99,
-    "en_oferta": false,
-    "descuento_pct": 0,
+    "en_oferta": true,
+    "descuento_pct": 90,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/231756",
@@ -3632,7 +3629,7 @@
    "horas_completo": 61.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:28+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:46+00:00"
  },
  {
   "id": 81,
@@ -3678,7 +3675,7 @@
    "horas_completo": 29.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:29+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:47+00:00"
  },
  {
   "id": 82,
@@ -3704,10 +3701,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 3.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 80,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/201101",
@@ -3723,7 +3720,7 @@
    "horas_completo": 27.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:31+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:49+00:00"
  },
  {
   "id": 83,
@@ -3768,7 +3765,7 @@
    "horas_completo": 34.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:37+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:52+00:00"
  },
  {
   "id": 84,
@@ -3813,7 +3810,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:32+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:50+00:00"
  },
  {
   "id": 85,
@@ -3858,7 +3855,7 @@
    "horas_completo": 46.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:33+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:51+00:00"
  },
  {
   "id": 86,
@@ -3903,7 +3900,7 @@
    "horas_completo": 36.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:35+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:53+00:00"
  },
  {
   "id": 87,
@@ -3948,7 +3945,7 @@
    "horas_completo": 40.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:36+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:54+00:00"
  },
  {
   "id": 88,
@@ -3994,7 +3991,7 @@
    "horas_completo": 85.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:06:37+00:00"
+  "ultima_actualizacion": "2026-12-22T13:32:55+00:00"
  },
  {
   "id": 89,
@@ -4040,7 +4037,7 @@
    "horas_completo": 52.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:15+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:32+00:00"
  },
  {
   "id": 90,
@@ -4086,7 +4083,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:17+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:36+00:00"
  },
  {
   "id": 91,
@@ -4131,7 +4128,7 @@
    "horas_completo": 67.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:22+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:37+00:00"
  },
  {
   "id": 92,
@@ -4177,7 +4174,7 @@
    "horas_completo": 30.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:21+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:39+00:00"
  },
  {
   "id": 93,
@@ -4204,10 +4201,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 3.74,
+    "precio_actual": 4.99,
     "precio_regular": 4.99,
-    "en_oferta": true,
-    "descuento_pct": 25,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10010458",
@@ -4223,7 +4220,7 @@
    "horas_completo": 58.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:17+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:33+00:00"
  },
  {
   "id": 94,
@@ -4268,7 +4265,7 @@
    "horas_completo": 206.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:18+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:34+00:00"
  },
  {
   "id": 95,
@@ -4314,7 +4311,7 @@
    "horas_completo": 155.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:19+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:35+00:00"
  },
  {
   "id": 96,
@@ -4360,7 +4357,7 @@
    "horas_completo": 51.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:20+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:38+00:00"
  },
  {
   "id": 97,
@@ -4405,7 +4402,7 @@
    "horas_completo": 6.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:23+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:40+00:00"
  },
  {
   "id": 98,
@@ -4450,7 +4447,7 @@
    "horas_completo": 25.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:24+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:41+00:00"
  },
  {
   "id": 99,
@@ -4496,7 +4493,7 @@
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:25+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:42+00:00"
  },
  {
   "id": 100,
@@ -4542,7 +4539,7 @@
    "horas_completo": 10.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:26+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:43+00:00"
  },
  {
   "id": 101,
@@ -4588,7 +4585,7 @@
    "horas_completo": 43.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:27+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:44+00:00"
  },
  {
   "id": 102,
@@ -4615,10 +4612,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 23.99,
+    "precio_actual": 59.99,
     "precio_regular": 59.99,
-    "en_oferta": true,
-    "descuento_pct": 60,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005126",
@@ -4634,7 +4631,7 @@
    "horas_completo": 94.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:28+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:45+00:00"
  },
  {
   "id": 103,
@@ -4680,7 +4677,7 @@
    "horas_completo": 26.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:29+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:46+00:00"
  },
  {
   "id": 104,
@@ -4725,7 +4722,7 @@
    "horas_completo": 19.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:30+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:47+00:00"
  },
  {
   "id": 106,
@@ -4771,7 +4768,7 @@
    "horas_completo": 118.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:31+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:48+00:00"
  },
  {
   "id": 107,
@@ -4817,7 +4814,7 @@
    "horas_completo": 99.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:33+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:49+00:00"
  },
  {
   "id": 108,
@@ -4862,7 +4859,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:33+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:50+00:00"
  },
  {
   "id": 109,
@@ -4908,7 +4905,7 @@
    "horas_completo": 102.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:34+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:51+00:00"
  },
  {
   "id": 110,
@@ -4953,7 +4950,7 @@
    "horas_completo": 30.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:35+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:52+00:00"
  },
  {
   "id": 111,
@@ -4999,7 +4996,7 @@
    "horas_completo": 15.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:36+00:00"
+  "ultima_actualizacion": "2026-12-22T13:33:53+00:00"
  },
  {
   "id": 112,
@@ -5045,7 +5042,7 @@
    "horas_completo": 91.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:37+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:02+00:00"
  },
  {
   "id": 113,
@@ -5090,7 +5087,7 @@
    "horas_completo": 149.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:38+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:02+00:00"
  },
  {
   "id": 114,
@@ -5135,7 +5132,7 @@
    "horas_completo": 69.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:39+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:03+00:00"
  },
  {
   "id": 115,
@@ -5180,7 +5177,7 @@
    "horas_completo": 32.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:40+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:04+00:00"
  },
  {
   "id": 346,
@@ -5225,7 +5222,7 @@
    "horas_completo": 100.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:41+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:06+00:00"
  },
  {
   "id": 347,
@@ -5270,7 +5267,7 @@
    "horas_completo": 86.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:43+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:06+00:00"
  },
  {
   "id": 348,
@@ -5315,7 +5312,7 @@
    "horas_completo": 29.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:08+00:00"
  },
  {
   "id": 349,
@@ -5361,7 +5358,7 @@
    "horas_completo": 50.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:07:45+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:09+00:00"
  },
  {
   "id": 350,
@@ -5388,10 +5385,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 11.99,
+    "precio_actual": 59.99,
     "precio_regular": 59.99,
-    "en_oferta": true,
-    "descuento_pct": 80,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/234423",
@@ -5407,7 +5404,7 @@
    "horas_completo": 62.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:24+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:47+00:00"
  },
  {
   "id": 351,
@@ -5434,10 +5431,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 11.99,
+    "precio_actual": 29.99,
     "precio_regular": 29.99,
-    "en_oferta": true,
-    "descuento_pct": 60,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10005985",
@@ -5453,7 +5450,7 @@
    "horas_completo": 31.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:26+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:50+00:00"
  },
  {
   "id": 352,
@@ -5498,7 +5495,7 @@
    "horas_completo": 66.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:27+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:51+00:00"
  },
  {
   "id": 353,
@@ -5543,7 +5540,7 @@
    "horas_completo": 86.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:30+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:54+00:00"
  },
  {
   "id": 354,
@@ -5588,7 +5585,7 @@
    "horas_completo": 51.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:25+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:48+00:00"
  },
  {
   "id": 355,
@@ -5633,7 +5630,7 @@
    "horas_completo": 35.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:28+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:49+00:00"
  },
  {
   "id": 356,
@@ -5678,7 +5675,7 @@
    "horas_completo": 36.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:29+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:57+00:00"
  },
  {
   "id": 357,
@@ -5723,7 +5720,7 @@
    "horas_completo": 94.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:31+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:53+00:00"
  },
  {
   "id": 358,
@@ -5749,10 +5746,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 5.09,
+    "precio_actual": 29.99,
     "precio_regular": 29.99,
-    "en_oferta": true,
-    "descuento_pct": 83,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/223963",
@@ -5768,7 +5765,7 @@
    "horas_completo": 113.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:33+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:55+00:00"
  },
  {
   "id": 359,
@@ -5813,7 +5810,7 @@
    "horas_completo": 18.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:41+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:56+00:00"
  },
  {
   "id": 360,
@@ -5858,7 +5855,7 @@
    "horas_completo": 139.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:41+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:57+00:00"
  },
  {
   "id": 361,
@@ -5903,7 +5900,7 @@
    "horas_completo": 68.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:35+00:00"
+  "ultima_actualizacion": "2026-12-22T13:34:58+00:00"
  },
  {
   "id": 362,
@@ -5948,7 +5945,7 @@
    "horas_completo": 101.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:44+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:03+00:00"
  },
  {
   "id": 363,
@@ -5994,7 +5991,7 @@
    "horas_completo": 74.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:41+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:00+00:00"
  },
  {
   "id": 364,
@@ -6039,7 +6036,7 @@
    "horas_completo": 152.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:42+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:01+00:00"
  },
  {
   "id": 365,
@@ -6084,7 +6081,7 @@
    "horas_completo": 51.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:02+00:00"
  },
  {
   "id": 366,
@@ -6130,7 +6127,7 @@
    "horas_completo": 55.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:43+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:06+00:00"
  },
  {
   "id": 367,
@@ -6175,7 +6172,7 @@
    "horas_completo": 44.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:44+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:04+00:00"
  },
  {
   "id": 368,
@@ -6220,7 +6217,7 @@
    "horas_completo": 62.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:46+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:05+00:00"
  },
  {
   "id": 369,
@@ -6246,10 +6243,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 4.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 75,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/223059",
@@ -6265,7 +6262,7 @@
    "horas_completo": 9.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:46+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:06+00:00"
  },
  {
   "id": 370,
@@ -6310,7 +6307,7 @@
    "horas_completo": 8.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:47+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:07+00:00"
  },
  {
   "id": 371,
@@ -6356,7 +6353,7 @@
    "horas_completo": 60.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:08+00:00"
  },
  {
   "id": 372,
@@ -6401,7 +6398,7 @@
    "horas_completo": 19.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:49+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:09+00:00"
  },
  {
   "id": 373,
@@ -6427,10 +6424,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 7.49,
+    "precio_actual": 49.99,
     "precio_regular": 49.99,
-    "en_oferta": true,
-    "descuento_pct": 85,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10003999",
@@ -6446,7 +6443,7 @@
    "horas_completo": 160.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:50+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:10+00:00"
  },
  {
   "id": 374,
@@ -6472,10 +6469,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 14.99,
+    "precio_actual": 49.99,
     "precio_regular": 49.99,
-    "en_oferta": true,
-    "descuento_pct": 70,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/228209",
@@ -6491,7 +6488,7 @@
    "horas_completo": 105.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:51+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:11+00:00"
  },
  {
   "id": 375,
@@ -6536,7 +6533,7 @@
    "horas_completo": 81.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:52+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:12+00:00"
  },
  {
   "id": 376,
@@ -6582,7 +6579,7 @@
    "horas_completo": 50.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:53+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:13+00:00"
  },
  {
   "id": 377,
@@ -6627,7 +6624,7 @@
    "horas_completo": 127.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:54+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:14+00:00"
  },
  {
   "id": 378,
@@ -6673,7 +6670,7 @@
    "horas_completo": 13.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:55+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:15+00:00"
  },
  {
   "id": 379,
@@ -6719,7 +6716,7 @@
    "horas_completo": 26.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:08:56+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:16+00:00"
  },
  {
   "id": 380,
@@ -6764,7 +6761,7 @@
    "horas_completo": 57.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:34+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:55+00:00"
  },
  {
   "id": 381,
@@ -6810,7 +6807,7 @@
    "horas_completo": 103.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:36+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:57+00:00"
  },
  {
   "id": 382,
@@ -6855,7 +6852,7 @@
    "horas_completo": 84.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:39+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:59+00:00"
  },
  {
   "id": 383,
@@ -6900,7 +6897,7 @@
    "horas_completo": 80.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:40+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:01+00:00"
  },
  {
   "id": 384,
@@ -6946,7 +6943,7 @@
    "horas_completo": 33.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:35+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:57+00:00"
  },
  {
   "id": 385,
@@ -6992,7 +6989,7 @@
    "horas_completo": 108.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:38+00:00"
+  "ultima_actualizacion": "2026-12-22T13:35:58+00:00"
  },
  {
   "id": 386,
@@ -7037,7 +7034,7 @@
    "horas_completo": 20.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:38+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:00+00:00"
  },
  {
   "id": 387,
@@ -7083,7 +7080,7 @@
    "horas_completo": 29.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:41+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:02+00:00"
  },
  {
   "id": 388,
@@ -7128,7 +7125,7 @@
    "horas_completo": 70.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:43+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:03+00:00"
  },
  {
   "id": 389,
@@ -7173,7 +7170,7 @@
    "horas_completo": 132.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:43+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:04+00:00"
  },
  {
   "id": 390,
@@ -7219,7 +7216,7 @@
    "horas_completo": 109.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:44+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:05+00:00"
  },
  {
   "id": 391,
@@ -7246,10 +7243,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 17.99,
+    "precio_actual": 59.99,
     "precio_regular": 59.99,
-    "en_oferta": true,
-    "descuento_pct": 70,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10007941",
@@ -7266,7 +7263,7 @@
    "horas_completo": 115.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:45+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:06+00:00"
  },
  {
   "id": 392,
@@ -7311,7 +7308,7 @@
    "horas_completo": 127.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:46+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:07+00:00"
  },
  {
   "id": 393,
@@ -7338,10 +7335,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 4.49,
+    "precio_actual": 29.99,
     "precio_regular": 29.99,
-    "en_oferta": true,
-    "descuento_pct": 85,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10001458",
@@ -7357,7 +7354,7 @@
    "horas_completo": 66.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:09+00:00"
  },
  {
   "id": 394,
@@ -7402,7 +7399,7 @@
    "horas_completo": 34.1,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:09+00:00"
  },
  {
   "id": 395,
@@ -7447,7 +7444,7 @@
    "horas_completo": 69.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:50+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:10+00:00"
  },
  {
   "id": 396,
@@ -7493,7 +7490,7 @@
    "horas_completo": 90.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:50+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:11+00:00"
  },
  {
   "id": 397,
@@ -7538,7 +7535,7 @@
    "horas_completo": 61.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:51+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:12+00:00"
  },
  {
   "id": 398,
@@ -7583,7 +7580,7 @@
    "horas_completo": 68.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:52+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:13+00:00"
  },
  {
   "id": 399,
@@ -7628,7 +7625,7 @@
    "horas_completo": 27.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:53+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:14+00:00"
  },
  {
   "id": 400,
@@ -7673,7 +7670,7 @@
    "horas_completo": 37.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:09:54+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:15+00:00"
  },
  {
   "id": 401,
@@ -7699,10 +7696,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 4.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 75,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/221813",
@@ -7718,7 +7715,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:00+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:16+00:00"
  },
  {
   "id": 402,
@@ -7744,10 +7741,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 5.99,
+    "precio_actual": 59.99,
     "precio_regular": 59.99,
-    "en_oferta": true,
-    "descuento_pct": 90,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/234659",
@@ -7763,7 +7760,7 @@
    "horas_completo": 51.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:01+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:17+00:00"
  },
  {
   "id": 403,
@@ -7808,7 +7805,7 @@
    "horas_completo": 13.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:01+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:18+00:00"
  },
  {
   "id": 404,
@@ -7853,7 +7850,7 @@
    "horas_completo": 317.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:02+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:20+00:00"
  },
  {
   "id": 405,
@@ -7879,10 +7876,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 4.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 75,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/204572",
@@ -7898,7 +7895,7 @@
    "horas_completo": 41.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:04+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:20+00:00"
  },
  {
   "id": 406,
@@ -7943,7 +7940,7 @@
    "horas_completo": 28.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:04+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:21+00:00"
  },
  {
   "id": 407,
@@ -7988,7 +7985,7 @@
    "horas_completo": 39.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:05+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:22+00:00"
  },
  {
   "id": 408,
@@ -8033,7 +8030,7 @@
    "horas_completo": 60.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:06+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:23+00:00"
  },
  {
   "id": 409,
@@ -8078,7 +8075,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:07+00:00"
+  "ultima_actualizacion": "2026-12-22T13:36:24+00:00"
  },
  {
   "id": 410,
@@ -8123,7 +8120,7 @@
    "horas_completo": 24.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:46+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:02+00:00"
  },
  {
   "id": 411,
@@ -8168,7 +8165,7 @@
    "horas_completo": 89.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:49+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:04+00:00"
  },
  {
   "id": 412,
@@ -8214,7 +8211,7 @@
    "horas_completo": 97.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:50+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:06+00:00"
  },
  {
   "id": 413,
@@ -8256,10 +8253,10 @@
   },
   "hltb": {
    "horas_main": 17.6,
-   "horas_completo": 46.4,
+   "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:52+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:09+00:00"
  },
  {
   "id": 414,
@@ -8298,17 +8295,14 @@
   ],
   "metacritic": {
    "score": 90,
-   "ok": true,
-   "desactualizado": true,
-   "error": "HTTP 404",
-   "dato_de": "2026-12-21T14:23:04+00:00"
+   "ok": true
   },
   "hltb": {
    "horas_main": 28.2,
    "horas_completo": 65.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:47+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:03+00:00"
  },
  {
   "id": 415,
@@ -8353,7 +8347,7 @@
    "horas_completo": 20.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:48+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:06+00:00"
  },
  {
   "id": 416,
@@ -8398,7 +8392,7 @@
    "horas_completo": 192.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:51+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:07+00:00"
  },
  {
   "id": 417,
@@ -8443,7 +8437,7 @@
    "horas_completo": 148.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:53+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:08+00:00"
  },
  {
   "id": 418,
@@ -8488,7 +8482,7 @@
    "horas_completo": 159.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:54+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:10+00:00"
  },
  {
   "id": 419,
@@ -8533,7 +8527,7 @@
    "horas_completo": 42.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:55+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:11+00:00"
  },
  {
   "id": 420,
@@ -8578,7 +8572,7 @@
    "horas_completo": 6.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:56+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:13+00:00"
  },
  {
   "id": 421,
@@ -8604,10 +8598,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 7.49,
+    "precio_actual": 14.99,
     "precio_regular": 14.99,
-    "en_oferta": true,
-    "descuento_pct": 50,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/202276",
@@ -8623,7 +8617,7 @@
    "horas_completo": 5.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:57+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:14+00:00"
  },
  {
   "id": 422,
@@ -8668,7 +8662,7 @@
    "horas_completo": 4.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:10:58+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:15+00:00"
  },
  {
   "id": 423,
@@ -8694,10 +8688,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 3.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 80,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/216211",
@@ -8713,7 +8707,7 @@
    "horas_completo": 5.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:00+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:15+00:00"
  },
  {
   "id": 424,
@@ -8758,7 +8752,7 @@
    "horas_completo": 24.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:00+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:17+00:00"
  },
  {
   "id": 425,
@@ -8801,10 +8795,10 @@
   },
   "hltb": {
    "horas_main": 25.1,
-   "horas_completo": 51.8,
+   "horas_completo": 51.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:01+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:18+00:00"
  },
  {
   "id": 426,
@@ -8850,7 +8844,7 @@
    "horas_completo": 249.6,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:02+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:18+00:00"
  },
  {
   "id": 427,
@@ -8895,7 +8889,7 @@
    "horas_completo": 17.7,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:03+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:20+00:00"
  },
  {
   "id": 428,
@@ -8941,7 +8935,7 @@
    "horas_completo": 24.8,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:04+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:20+00:00"
  },
  {
   "id": 429,
@@ -8987,7 +8981,7 @@
    "horas_completo": 5.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:05+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:21+00:00"
  },
  {
   "id": 430,
@@ -9033,7 +9027,7 @@
    "horas_completo": 20.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:06+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:23+00:00"
  },
  {
   "id": 431,
@@ -9079,7 +9073,7 @@
    "horas_completo": 32.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:07+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:24+00:00"
  },
  {
   "id": 432,
@@ -9124,7 +9118,7 @@
    "horas_completo": 131.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:08+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:24+00:00"
  },
  {
   "id": 433,
@@ -9170,7 +9164,7 @@
    "horas_completo": 110.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:09+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:26+00:00"
  },
  {
   "id": 434,
@@ -9215,7 +9209,7 @@
    "horas_completo": 769.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:13+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:26+00:00"
  },
  {
   "id": 435,
@@ -9260,7 +9254,7 @@
    "horas_completo": 143.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:11+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:27+00:00"
  },
  {
   "id": 436,
@@ -9287,10 +9281,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 4.99,
-    "precio_regular": 49.99,
-    "en_oferta": true,
-    "descuento_pct": 90,
+    "precio_actual": 41.99,
+    "precio_regular": 41.99,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/201061",
@@ -9307,7 +9301,7 @@
    "horas_completo": 40.0,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:12+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:28+00:00"
  },
  {
   "id": 437,
@@ -9353,7 +9347,7 @@
    "horas_completo": 46.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:13+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:30+00:00"
  },
  {
   "id": 438,
@@ -9398,7 +9392,7 @@
    "horas_completo": 24.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:14+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:30+00:00"
  },
  {
   "id": 439,
@@ -9443,7 +9437,7 @@
    "horas_completo": 37.3,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:16+00:00"
+  "ultima_actualizacion": "2026-12-22T13:37:31+00:00"
  },
  {
   "id": 440,
@@ -9488,7 +9482,7 @@
    "horas_completo": 10.5,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:53+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:09+00:00"
  },
  {
   "id": 441,
@@ -9534,7 +9528,7 @@
    "horas_completo": 15.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:55+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:11+00:00"
  },
  {
   "id": 442,
@@ -9579,7 +9573,7 @@
    "horas_completo": 27.4,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:58+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:13+00:00"
  },
  {
   "id": 443,
@@ -9605,10 +9599,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 9.99,
+    "precio_actual": 19.99,
     "precio_regular": 19.99,
-    "en_oferta": true,
-    "descuento_pct": 50,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS4",
     "url": "https://store.playstation.com/en-us/concept/222727",
@@ -9624,7 +9618,7 @@
    "horas_completo": 32.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:59+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:16+00:00"
  },
  {
   "id": 444,
@@ -9669,7 +9663,7 @@
    "horas_completo": 22.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:54+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:10+00:00"
  },
  {
   "id": 445,
@@ -9695,10 +9689,10 @@
    },
    {
     "tienda": "PlayStation Store",
-    "precio_actual": 29.99,
+    "precio_actual": 59.99,
     "precio_regular": 59.99,
-    "en_oferta": true,
-    "descuento_pct": 50,
+    "en_oferta": false,
+    "descuento_pct": 0,
     "formato": "Digital",
     "plataforma": "PS5",
     "url": "https://store.playstation.com/en-us/concept/10007897",
@@ -9714,7 +9708,7 @@
    "horas_completo": 18.9,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:56+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:12+00:00"
  },
  {
   "id": 446,
@@ -9759,6 +9753,6 @@
    "horas_completo": 157.2,
    "ok": true
   },
-  "ultima_actualizacion": "2026-12-22T00:11:57+00:00"
+  "ultima_actualizacion": "2026-12-22T13:38:15+00:00"
  }
 ]
